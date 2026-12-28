@@ -1,4610 +1,666 @@
 <!DOCTYPE html>
-<html lang="bn" class="dark">
+<html lang="bn" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-
-  <title>TakaEarn - অনলাইন ইনকাম ও পুরষ্কার প্ল্যাটফর্ম</title>
-
-  <!-- Tailwind -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              50: '#ecfdf5',
-              500: '#10b981',
-              600: '#059669',
-              700: '#047857',
-              900: '#064e3b'
-            },
-            accent: '#f59e0b'
-          }
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tahfizul Quran Ideal Madrasa | তাহফিজুল কুরআন আইডিয়াল মাদরাসা</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Hind Siliguri (Bengali) & Inter (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Hind Siliguri"', '"Inter"', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: {
+                            50: '#ecfdf5',
+                            100: '#d1fae5',
+                            600: '#059669',
+                            700: '#047857',
+                            800: '#065f46',
+                            900: '#064e3b',
+                        },
+                        gold: {
+                            400: '#fbbf24',
+                            500: '#f59e0b',
+                            600: '#d97706',
+                        }
+                    }
+                }
+            }
         }
-      }
-    }
-  </script>
-
-  <!-- Google Font -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
-
-  <!-- Font Awesome -->
-  <link
-    rel="stylesheet"
-    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-  >
-
-  <style>
-    * {
-      font-family: 'Hind Siliguri', sans-serif;
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    body {
-      overflow-x: hidden;
-    }
-
-    .glass-card {
-      background: rgba(30, 41, 59, 0.85);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .glow-effect {
-      box-shadow: 0 0 20px rgba(16, 185, 129, 0.2);
-    }
-
-    ::-webkit-scrollbar {
-      width: 6px;
-    }
-
-    ::-webkit-scrollbar-track {
-      background: #0f172a;
-    }
-
-    ::-webkit-scrollbar-thumb {
-      background: #334155;
-      border-radius: 4px;
-    }
-
-    @keyframes marquee {
-      0% {
-        transform: translateX(100%);
-      }
-
-      100% {
-        transform: translateX(-100%);
-      }
-    }
-
-    .animate-marquee {
-      display: inline-block;
-      white-space: nowrap;
-      animation: marquee 20s linear infinite;
-    }
-  </style>
-
-  <!-- Banner Ad -->
-  <script
-    data-cfasync="false"
-    src="https://brijmohan.org/14/1fdab4a25a9108c5153cd78d6b905d72">
-  </script>
+    </script>
 </head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-primary-600 selection:text-white">
 
-<body class="bg-slate-950 text-slate-100 min-h-screen pb-24 md:pb-6 select-none">
-
-<!-- ========================================================= -->
-<!-- HEADER -->
-<!-- ========================================================= -->
-
-<header class="sticky top-0 z-40 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 px-4 py-3">
-
-  <div class="max-w-4xl mx-auto flex items-center justify-between">
-
-    <!-- Logo -->
-    <div
-      class="flex items-center space-x-2 space-x-reverse cursor-pointer"
-      onclick="switchTab('tab-dashboard')"
-    >
-
-      <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-emerald-400 flex items-center justify-center shadow-lg shadow-brand-500/30">
-
-        <i class="fa-solid fa-sack-dollar text-slate-950 text-xl"></i>
-
-      </div>
-
-      <div>
-
-        <h1 class="font-bold text-lg leading-none tracking-tight text-white">
-          TakaEarn
-        </h1>
-
-        <span class="text-[10px] text-brand-500 font-semibold uppercase tracking-wider">
-          টাকা ইনকাম প্ল্যাটফর্ম
-        </span>
-
-      </div>
-
+    <!-- Top Notice Ticker Bar -->
+    <div class="bg-primary-900 text-white text-sm py-2 px-4">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-2 w-full sm:w-auto overflow-hidden">
+                <span class="bg-gold-500 text-primary-900 font-bold px-2.5 py-0.5 rounded-full text-xs shrink-0">জরুরি নোটিশ</span>
+                <marquee behavior="scroll" direction="left" class="text-primary-50" id="tickerText">
+                    ২০২৬-২৭ শিক্ষাবর্ষে হিফজ ও নূরানী বিভাগে আবাসিক ও অনাবাসিক ভর্তি চলছে! আসন সংখ্যা সীমিত।
+                </marquee>
+            </div>
+            <div class="hidden md:flex items-center gap-4 text-xs text-primary-100 shrink-0">
+                <span><i class="fa-solid fa-phone mr-1 text-gold-400"></i> ০১৭১২-৩৪৫৬৭৮</span>
+                <span><i class="fa-solid fa-location-dot mr-1 text-gold-400"></i> ঢাকা, বাংলাদেশ</span>
+            </div>
+        </div>
     </div>
 
-    <!-- Header User -->
-    <div
-      id="auth-header-section"
-      class="flex items-center space-x-3 space-x-reverse"
-    >
+    <!-- Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <a href="#" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-xl bg-primary-800 text-gold-400 flex items-center justify-center shadow-md group-hover:bg-primary-700 transition">
+                        <i class="fa-solid fa-book-quran text-2xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-lg sm:text-xl font-bold text-primary-900 leading-tight">Tahfizul Quran</h1>
+                        <p class="text-xs font-medium text-gold-600 tracking-wide">IDEAL MADRASA</p>
+                    </div>
+                </a>
 
-      <!-- Coins -->
-      <div
-        id="user-coin-badge"
-        class="flex items-center space-x-2 space-x-reverse bg-slate-800 px-3 py-1.5 rounded-full border border-slate-700"
-      >
+                <!-- Desktop Menu -->
+                <nav class="hidden lg:flex items-center gap-7 font-medium text-slate-700">
+                    <a href="#home" class="hover:text-primary-700 transition">হোম</a>
+                    <a href="#hifz" class="hover:text-primary-700 transition">হিফজ বিভাগ</a>
+                    <a href="#routine" class="hover:text-primary-700 transition">দৈনিক রুটিন</a>
+                    <a href="#residential" class="hover:text-primary-700 transition">আবাসিক তথ্য</a>
+                    <a href="#notices" class="hover:text-primary-700 transition">নোটিশ বোর্ড</a>
+                    <a href="#admission" class="hover:text-primary-700 transition">ভর্তি</a>
+                </nav>
 
-        <i class="fa-solid fa-coins text-amber-400 animate-pulse"></i>
-
-        <span
-          id="header-user-coins"
-          class="font-bold text-amber-300 text-sm"
-        >
-          0
-        </span>
-
-        <span class="text-xs text-slate-400">
-          কয়েন
-        </span>
-
-      </div>
-
-      <!-- Login -->
-      <button
-        id="login-btn"
-        onclick="openLoginModal()"
-        class="flex items-center space-x-2 space-x-reverse bg-brand-600 hover:bg-brand-500 active:scale-95 text-slate-950 font-bold px-3.5 py-1.5 rounded-xl text-xs sm:text-sm transition-all shadow-lg shadow-brand-600/30"
-      >
-
-        <i class="fa-solid fa-right-to-bracket"></i>
-
-        <span>
-          লগইন
-        </span>
-
-      </button>
-
-      <!-- User Avatar -->
-      <div
-        id="user-avatar-btn"
-        class="hidden relative cursor-pointer flex items-center space-x-2 space-x-reverse"
-        onclick="switchTab('tab-referral')"
-      >
-
-        <img
-          id="user-avatar-img"
-          src="https://api.dicebear.com/7.x/bottts/svg?seed=user"
-          class="w-9 h-9 rounded-full border-2 border-brand-500 bg-slate-800"
-        >
-
-        <span
-          id="header-user-name"
-          class="hidden sm:inline text-xs font-semibold text-slate-300"
-        >
-          ব্যবহারকারী
-        </span>
-
-      </div>
-
-    </div>
-
-  </div>
-
-</header>
-<script async="async" data-cfasync="false" src="https://brijmohan.org/21/81681f9a0415cea945f35f0646ef8f46"></script>
-<div id="container-81681f9a0415cea945f35f0646ef8f46"></div>
-
-<!-- ========================================================= -->
-<!-- MAIN -->
-<!-- ========================================================= -->
-
-<main class="max-w-4xl mx-auto px-4 py-5">
-
-  <!-- Notice -->
-  <div
-    class="mb-5 bg-gradient-to-r from-emerald-900/40 via-slate-900 to-slate-900 border border-emerald-500/30 rounded-xl p-3 flex items-center space-x-3 space-x-reverse shadow-md"
-  >
-
-    <div class="p-2 bg-emerald-500/20 text-emerald-400 rounded-lg">
-
-      <i class="fa-solid fa-bullhorn text-sm"></i>
-
-    </div>
-
-    <div class="overflow-hidden text-xs md:text-sm text-slate-300 flex-1">
-
-      <p class="whitespace-nowrap animate-marquee">
-
-        📢
-
-        <span class="font-bold text-amber-400">
-          বিশেষ বিজ্ঞপ্তি:
-        </span>
-
-        প্রতিদিন ডেইলি চেক-ইন করুন, গেম খেলে পয়েন্ট ইনকাম করুন!
-
-      </p>
-
-    </div>
-
-  </div>
-
-
-  <!-- ========================================================= -->
-  <!-- AD -->
-  <!-- ========================================================= -->
-
-  <div class="mb-5 flex justify-center">
-
-    <div
-      id="ad-banner-300x250"
-      class="glass-card p-2 rounded-2xl border border-slate-800 min-w-[300px] min-h-[250px] flex items-center justify-center text-slate-500 text-xs text-center shadow-lg"
-    >
-
-      <div>
-
-        <script>
-          atOptions = {
-            'key': 'b5695a481e20c6066d1bb6e1bdd405be',
-            'format': 'iframe',
-            'height': 250,
-            'width': 300,
-            'params': {}
-          };
-        </script>
-
-        <script src="https://brijmohan.org/22/b5695a481e20c6066d1bb6e1bdd405be"></script>
-
-      </div>
-
-    </div>
-
-  </div>
-
-
-  <!-- ========================================================= -->
-  <!-- DASHBOARD -->
-  <!-- ========================================================= -->
-
-  <section
-    id="tab-dashboard"
-    class="tab-content space-y-5"
-  >
-
-    <!-- Hero -->
-    <div
-      class="glass-card rounded-2xl p-5 md:p-6 relative overflow-hidden border border-brand-500/20 glow-effect"
-    >
-
-      <div class="absolute -right-8 -bottom-8 w-40 h-40 bg-brand-500/10 rounded-full blur-2xl"></div>
-
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
-
-        <div>
-
-          <span
-            class="text-[11px] font-semibold text-brand-400 uppercase tracking-widest bg-brand-500/10 px-3 py-1 rounded-full border border-brand-500/20"
-          >
-            স্বাগতম
-          </span>
-
-          <h2
-            id="dash-user-name"
-            class="text-2xl md:text-3xl font-extrabold text-white mt-2"
-          >
-            ব্যবহারকারী
-          </h2>
-
-          <p class="text-slate-400 text-xs md:text-sm mt-1">
-            পয়েন্ট সংগ্রহ করুন এবং আপনার ওয়ালেট পরিচালনা করুন।
-          </p>
-
+                <!-- Action Buttons -->
+                <div class="flex items-center gap-3">
+                    <button onclick="openAdminModal()" class="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-900 text-white text-sm font-medium px-4 py-2.5 rounded-xl shadow-sm transition cursor-pointer">
+                        <i class="fa-solid fa-user-shield text-gold-400"></i>
+                        <span class="hidden sm:inline">অ্যাডমিন প্যানেল</span>
+                    </button>
+                    <a href="#admission" class="hidden sm:inline-flex items-center gap-2 bg-primary-700 hover:bg-primary-800 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow-md transition">
+                        ভর্তি ফরম
+                    </a>
+                    <!-- Mobile Menu Toggle -->
+                    <button onclick="toggleMobileMenu()" class="lg:hidden p-2.5 rounded-lg text-slate-700 hover:bg-slate-100">
+                        <i class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
         </div>
 
-
-        <!-- Daily -->
-        <button
-          id="daily-checkin-btn"
-          onclick="claimDailyCheckin()"
-          class="shrink-0 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 active:scale-95 text-slate-950 font-bold px-5 py-3 rounded-xl transition-all shadow-lg shadow-amber-500/20 flex items-center justify-center space-x-2 space-x-reverse"
-        >
-
-          <i class="fa-solid fa-calendar-check text-lg"></i>
-
-          <span id="daily-btn-text">
-            ডেইলি চেক-ইন (+১০০ পয়েন্ট)
-          </span>
-
-        </button>
-
-      </div>
-
-
-      <!-- Stats -->
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4 mt-6">
-
-        <!-- Balance -->
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
-
-          <span class="text-xs text-slate-400 flex items-center space-x-1.5 space-x-reverse">
-
-            <i class="fa-solid fa-coins text-amber-400"></i>
-
-            <span>
-              বর্তমান ব্যালেন্স
-            </span>
-
-          </span>
-
-          <div
-            id="dash-coins"
-            class="text-lg md:text-xl font-bold text-amber-300 mt-1"
-          >
-            0
-          </div>
-
-          <span
-            id="dash-bdt"
-            class="text-[11px] text-slate-400"
-          >
-            ≈ ৳0.00 BDT
-          </span>
-
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-slate-100 px-4 pt-2 pb-4 space-y-1 shadow-lg">
+            <a href="#home" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-medium hover:bg-primary-50 hover:text-primary-800">হোম</a>
+            <a href="#hifz" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-medium hover:bg-primary-50 hover:text-primary-800">হিফজ বিভাগ</a>
+            <a href="#routine" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-medium hover:bg-primary-50 hover:text-primary-800">দৈনিক রুটিন</a>
+            <a href="#residential" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-medium hover:bg-primary-50 hover:text-primary-800">আবাসিক তথ্য</a>
+            <a href="#notices" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-medium hover:bg-primary-50 hover:text-primary-800">নোটিশ বোর্ড</a>
+            <a href="#admission" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-lg font-medium bg-primary-700 text-white text-center mt-2">অনলাইন ভর্তি ফরম</a>
         </div>
+    </header>
 
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-gradient-to-br from-primary-900 via-primary-800 to-emerald-950 text-white overflow-hidden">
+        <!-- Decorative Pattern -->
+        <div class="absolute inset-0 opacity-10" style="background-image: radial-gradient(#fbbf24 1px, transparent 1px); background-size: 28px 28px;"></div>
+        
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 px-4 py-1.5 rounded-full text-sm text-gold-400 font-medium">
+                        <i class="fa-solid fa-star-and-crescent"></i>
+                        <span>বিসমিল্লাহির রাহমানির রাহীম</span>
+                    </div>
+                    <h2 class="text-3xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                        আধুনিক ও দ্বীনি শিক্ষার <span class="text-gold-400">অনন্য সমন্বয়</span>
+                    </h2>
+                    <p class="text-lg text-primary-100 max-w-2xl mx-auto lg:mx-0 leading-relaxed">
+                        তাহফিজুল কুরআন আইডিয়াল মাদরাসা — অভিজ্ঞ হাফেজ ও আলেমদের নিবিড় তত্ত্বাবধানে সহীহ-শুদ্ধভাবে কুরআন হিফজ এবং সাধারণ শিক্ষার এক নির্ভরযোগ্য প্রতিষ্ঠান।
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2">
+                        <a href="#admission" class="inline-flex items-center justify-center gap-2 bg-gold-500 hover:bg-gold-600 text-primary-950 font-bold px-8 py-3.5 rounded-xl shadow-lg transition transform hover:-translate-y-0.5">
+                            <i class="fa-solid fa-pen-to-square"></i> এখনই ভর্তি হন
+                        </a>
+                        <a href="#hifz" class="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 text-white font-semibold px-8 py-3.5 rounded-xl transition">
+                            <i class="fa-solid fa-circle-info"></i> বিভাগসমূহ দেখুন
+                        </a>
+                    </div>
+                </div>
 
-        <!-- Total -->
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
-
-          <span class="text-xs text-slate-400 flex items-center space-x-1.5 space-x-reverse">
-
-            <i class="fa-solid fa-chart-line text-brand-400"></i>
-
-            <span>
-              সর্বমোট আয়
-            </span>
-
-          </span>
-
-          <div
-            id="dash-total-earned"
-            class="text-lg md:text-xl font-bold text-brand-400 mt-1"
-          >
-            0
-          </div>
-
-          <span class="text-[11px] text-slate-400">
-            কয়েন অর্জিত
-          </span>
-
+                <!-- Hero Stats Card -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-3xl p-6 sm:p-8 shadow-2xl">
+                        <h3 class="text-xl font-bold text-gold-400 mb-6 flex items-center gap-2">
+                            <i class="fa-solid fa-award"></i> আমাদের সাফল্যের এক ঝলক
+                        </h3>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="bg-primary-950/50 rounded-2xl p-5 text-center border border-white/10">
+                                <p class="text-3xl font-bold text-white">২৫০+</p>
+                                <p class="text-sm text-primary-200 mt-1">বর্তমান শিক্ষার্থী</p>
+                            </div>
+                            <div class="bg-primary-950/50 rounded-2xl p-5 text-center border border-white/10">
+                                <p class="text-3xl font-bold text-gold-400">৪৫+</p>
+                                <p class="text-sm text-primary-200 mt-1">হিফজ সম্পন্নকারী</p>
+                            </div>
+                            <div class="bg-primary-950/50 rounded-2xl p-5 text-center border border-white/10">
+                                <p class="text-3xl font-bold text-white">১৮+</p>
+                                <p class="text-sm text-primary-200 mt-1">অভিজ্ঞ উস্তাদ</p>
+                            </div>
+                            <div class="bg-primary-950/50 rounded-2xl p-5 text-center border border-white/10">
+                                <p class="text-3xl font-bold text-emerald-400">১০০%</p>
+                                <p class="text-sm text-primary-200 mt-1">নিরাপদ আবাসন</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-
-
-        <!-- Referral -->
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
-
-          <span class="text-xs text-slate-400 flex items-center space-x-1.5 space-x-reverse">
-
-            <i class="fa-solid fa-users text-blue-400"></i>
-
-            <span>
-              মোট রেফারেল
-            </span>
-
-          </span>
-
-          <div
-            id="dash-referrals"
-            class="text-lg md:text-xl font-bold text-blue-400 mt-1"
-          >
-            0
-          </div>
-
-          <span class="text-[11px] text-slate-400">
-            জন বন্ধু
-          </span>
-
-        </div>
-
-
-        <!-- Status -->
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
-
-          <span class="text-xs text-slate-400 flex items-center space-x-1.5 space-x-reverse">
-
-            <i class="fa-solid fa-shield-halved text-emerald-400"></i>
-
-            <span>
-              স্ট্যাটাস
-            </span>
-
-          </span>
-
-          <div class="text-xs md:text-sm font-bold text-emerald-400 mt-1">
-
-            <i class="fa-solid fa-circle-check text-xs"></i>
-
-            <span id="account-status-label">
-              মেহমান মোড
-            </span>
-
-          </div>
-
-          <span class="text-[10px] text-slate-400">
-            Firebase Account
-          </span>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- Quick Tasks -->
-    <div>
-
-      <h3
-        class="text-base md:text-lg font-bold text-white mb-3 flex items-center space-x-2 space-x-reverse"
-      >
-
-        <i class="fa-solid fa-wand-magic-sparkles text-amber-400"></i>
-
-        <span>
-          দ্রুত ইনকাম টাস্ক
-        </span>
-
-      </h3>
-
-
-      <div class="grid grid-cols-1 gap-3">
-
-        <!-- Sponsored Tasks -->
-        <button
-          onclick="switchTab('tab-tasks','ads')"
-          class="glass-card p-4 rounded-2xl hover:border-brand-500/50 transition-all text-right group"
-        >
-
-          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg mb-2">
-
-            <i class="fa-solid fa-rectangle-ad"></i>
-
-          </div>
-
-          <h4 class="font-bold text-white text-sm">
-            Sponsored Tasks
-          </h4>
-
-          <p class="text-[11px] text-slate-400 mt-0.5">
-            Sponsored task সম্পন্ন করে পয়েন্ট নিন
-          </p>
-
-        </button>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- ========================================================= -->
-  <!-- TASKS -->
-  <!-- ========================================================= -->
-
-  <section
-    id="tab-tasks"
-    class="tab-content hidden space-y-6"
-  >
-
-    <div class="flex items-center justify-between border-b border-slate-800 pb-3">
-
-      <div>
-
-        <h2 class="text-lg md:text-xl font-bold text-white">
-          ইনকাম টাস্ক সেকশন
-        </h2>
-
-        <p class="text-xs text-slate-400">
-          কাজ সম্পন্ন করুন এবং পয়েন্ট নিন
-        </p>
-
-      </div>
-
-      <span class="bg-brand-500/10 text-brand-400 text-xs px-3 py-1 rounded-full border border-brand-500/20 font-semibold">
-        ১,০০০ কয়েন = ৳১০
-      </span>
-
-    </div>
-
-
-    <!-- Sponsored Tasks -->
-    <div
-      id="task-ads-card"
-      class="glass-card rounded-2xl p-5 md:p-6"
-    >
-
-      <div class="flex items-center justify-between mb-4">
-
-        <div class="flex items-center space-x-3 space-x-reverse">
-
-          <div class="w-10 h-10 rounded-xl bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-lg">
-
-            <i class="fa-solid fa-rectangle-ad"></i>
-
-          </div>
-
-          <div>
-
-            <h3 class="font-bold text-white text-sm sm:text-base">
-              Sponsored Tasks
-            </h3>
-
-            <p class="text-xs text-slate-400">
-              Sponsored link visit করুন
-            </p>
-
-          </div>
-
-        </div>
-
-      </div>
-
-
-      <div class="space-y-3">
-
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800 flex items-center justify-between">
-
-          <div>
-
-            <h4 class="font-bold text-xs sm:text-sm text-white">
-              স্পন্সর টাস্ক #১
-            </h4>
-
-            <p class="text-[11px] text-slate-400">
-              Sponsored link
-            </p>
-
-          </div>
-
-          <button
-            onclick="triggerSmartlinkAd(50)"
-            class="bg-brand-600 hover:bg-brand-500 text-slate-950 font-bold px-3 py-1.5 rounded-xl text-xs"
-          >
-            +৫০
-          </button>
-
-        </div>
-
-
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800 flex items-center justify-between">
-
-          <div>
-
-            <h4 class="font-bold text-xs sm:text-sm text-white">
-              বিশেষ অফার #২
-            </h4>
-
-            <p class="text-[11px] text-slate-400">
-              Sponsored link
-            </p>
-
-          </div>
-
-          <button
-            onclick="triggerSmartlinkAd(75)"
-            class="bg-brand-600 hover:bg-brand-500 text-slate-950 font-bold px-3 py-1.5 rounded-xl text-xs"
-          >
-            +৭৫
-          </button>
-
-        </div>
-
-
-        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800 flex items-center justify-between">
-
-          <div>
-
-            <h4 class="font-bold text-xs sm:text-sm text-white">
-              মেগা বোনাস #৩
-            </h4>
-
-            <p class="text-[11px] text-slate-400">
-              Sponsored link
-            </p>
-
-          </div>
-
-          <button
-            onclick="triggerSmartlinkAd(100)"
-            class="bg-brand-600 hover:bg-brand-500 text-slate-950 font-bold px-3 py-1.5 rounded-xl text-xs"
-          >
-            +১০০
-          </button>
-
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- ========================================================= -->
-  <!-- WALLET -->
-  <!-- ========================================================= -->
-
-  <section
-    id="tab-wallet"
-    class="tab-content hidden space-y-5"
-  >
-
-    <div class="border-b border-slate-800 pb-3">
-
-      <h2 class="text-lg md:text-xl font-bold text-white">
-        ওয়ালেট ও উইথড্রয়াল
-      </h2>
-
-      <p class="text-xs text-slate-400">
-        আপনার earned coins পরিচালনা করুন
-      </p>
-
-    </div>
-
-
-    <!-- Converter -->
-    <div
-      class="glass-card p-5 rounded-2xl border border-brand-500/20"
-    >
-
-      <h3 class="font-bold text-white text-xs sm:text-sm mb-3">
-
-        <i class="fa-solid fa-calculator text-brand-400"></i>
-
-        পয়েন্ট কনভার্টার
-
-      </h3>
-
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
-
-        <input
-          type="number"
-          id="calc-coins-input"
-          oninput="convertCoinsToBDT()"
-          placeholder="কয়েন লিখুন"
-          class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2 text-sm text-white"
-        >
-
-
-        <div class="bg-slate-900/90 p-3 rounded-xl border border-slate-800">
-
-          <span class="text-[11px] text-slate-400">
-            সমপরিমাণ টাকা
-          </span>
-
-          <div
-            id="calc-bdt-output"
-            class="text-lg sm:text-xl font-extrabold text-brand-400"
-          >
-            ৳ 0.00
-          </div>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- Withdrawal -->
-    <div class="glass-card p-5 rounded-2xl">
-
-      <h3 class="font-bold text-white mb-3 text-sm sm:text-base">
-
-        <i class="fa-solid fa-money-bill-transfer text-emerald-400"></i>
-
-        উইথড্র রিকোয়েস্ট
-
-      </h3>
-
-
-      <form
-        id="withdraw-form"
-        onsubmit="handleWithdrawalSubmit(event)"
-        class="space-y-4"
-      >
-
-        <!-- Method -->
-        <div>
-
-          <label class="block text-xs font-semibold text-slate-300 mb-2">
-            পেমেন্ট মেথড
-          </label>
-
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-2.5">
-
-            <label class="cursor-pointer">
-
-              <input
-                type="radio"
-                name="pay_method"
-                value="bKash"
-                class="peer hidden"
-                checked
-                onchange="updateWithdrawalThreshold('bKash')"
-              >
-
-              <div class="p-2.5 bg-slate-900 border border-slate-800 peer-checked:border-pink-500 rounded-xl text-center">
-
-                <i class="fa-solid fa-wallet text-pink-500"></i>
-
-                <span class="text-xs font-bold text-white block">
-                  বিকাশ
-                </span>
-
-                <span class="text-[10px] text-slate-400">
-                  মিনিমাম ৳৫০
-                </span>
-
-              </div>
-
-            </label>
-
-
-            <label class="cursor-pointer">
-
-              <input
-                type="radio"
-                name="pay_method"
-                value="Nagad"
-                class="peer hidden"
-                onchange="updateWithdrawalThreshold('Nagad')"
-              >
-
-              <div class="p-2.5 bg-slate-900 border border-slate-800 peer-checked:border-orange-500 rounded-xl text-center">
-
-                <i class="fa-solid fa-mobile-screen text-orange-500"></i>
-
-                <span class="text-xs font-bold text-white block">
-                  নগদ
-                </span>
-
-                <span class="text-[10px] text-slate-400">
-                  মিনিমাম ৳৫০
-                </span>
-
-              </div>
-
-            </label>
-
-
-            <label class="cursor-pointer">
-
-              <input
-                type="radio"
-                name="pay_method"
-                value="Rocket"
-                class="peer hidden"
-                onchange="updateWithdrawalThreshold('Rocket')"
-              >
-
-              <div class="p-2.5 bg-slate-900 border border-slate-800 peer-checked:border-purple-500 rounded-xl text-center">
-
-                <i class="fa-solid fa-building-columns text-purple-400"></i>
-
-                <span class="text-xs font-bold text-white block">
-                  রকেট
-                </span>
-
-                <span class="text-[10px] text-slate-400">
-                  মিনিমাম ৳৫০
-                </span>
-
-              </div>
-
-            </label>
-
-
-            <label class="cursor-pointer">
-
-              <input
-                type="radio"
-                name="pay_method"
-                value="Recharge"
-                class="peer hidden"
-                onchange="updateWithdrawalThreshold('Recharge')"
-              >
-
-              <div class="p-2.5 bg-slate-900 border border-slate-800 peer-checked:border-blue-500 rounded-xl text-center">
-
-                <i class="fa-solid fa-tower-cell text-blue-400"></i>
-
-                <span class="text-xs font-bold text-white block">
-                  রিচার্জ
-                </span>
-
-                <span class="text-[10px] text-slate-400">
-                  মিনিমাম ৳২০
-                </span>
-
-              </div>
-
-            </label>
-
-
-            <label class="cursor-pointer">
-
-              <input
-                type="radio"
-                name="pay_method"
-                value="Crypto"
-                class="peer hidden"
-                onchange="updateWithdrawalThreshold('Crypto')"
-              >
-
-              <div class="p-2.5 bg-slate-900 border border-slate-800 peer-checked:border-amber-500 rounded-xl text-center">
-
-                <i class="fa-brands fa-bitcoin text-amber-400"></i>
-
-                <span class="text-xs font-bold text-white block">
-                  ক্রিপ্টো
-                </span>
-
-                <span class="text-[10px] text-slate-400">
-                  মিনিমাম ৳৫০০
-                </span>
-
-              </div>
-
-            </label>
-
-
-            <label class="cursor-pointer">
-
-              <input
-                type="radio"
-                name="pay_method"
-                value="Payoneer"
-                class="peer hidden"
-                onchange="updateWithdrawalThreshold('Payoneer')"
-              >
-
-              <div class="p-2.5 bg-slate-900 border border-slate-800 peer-checked:border-emerald-500 rounded-xl text-center">
-
-                <i class="fa-solid fa-globe text-emerald-400"></i>
-
-                <span class="text-xs font-bold text-white block">
-                  Payoneer
-                </span>
-
-                <span class="text-[10px] text-slate-400">
-                  মিনিমাম ৳৫০০
-                </span>
-
-              </div>
-
-            </label>
-
-          </div>
-
-        </div>
-
-
-        <!-- Account -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-
-          <input
-            type="text"
-            id="withdraw-account-no"
-            required
-            placeholder="017xxxxxxxx"
-            class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white"
-          >
-
-          <input
-            type="number"
-            id="withdraw-coin-amount"
-            required
-            placeholder="কয়েন"
-            class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-sm text-white"
-          >
-
-        </div>
-
-
-        <div
-          id="withdraw-threshold-hint"
-          class="text-xs text-amber-400 bg-amber-500/10 p-2.5 rounded-xl border border-amber-500/20"
-        >
-          💡 সর্বনিম্ন উইথড্র: ৫,০০০ কয়েন
-        </div>
-
-
-        <button
-          type="submit"
-          class="w-full bg-brand-600 hover:bg-brand-500 text-slate-950 font-bold py-3 rounded-xl"
-        >
-
-          <i class="fa-solid fa-paper-plane"></i>
-
-          উইথড্র রিকোয়েস্ট পাঠান
-
-        </button>
-
-      </form>
-
-    </div>
-
-
-    <!-- Transactions -->
-    <div class="glass-card p-5 rounded-2xl">
-
-      <h3 class="font-bold text-white mb-3 text-sm sm:text-base">
-
-        <i class="fa-solid fa-clock-rotate-left text-slate-400"></i>
-
-        লেনদেনের ইতিহাস
-
-      </h3>
-
-      <div
-        id="transaction-history-list"
-        class="space-y-2.5"
-      >
-
-        <div class="text-center py-6 text-slate-500 text-xs">
-          লোড হচ্ছে...
-        </div>
-
-      </div>
-
-    </div>
-
-  </section>
-
-
-  <!-- ========================================================= -->
-  <!-- PROFILE -->
-  <!-- ========================================================= -->
-
-  <section
-    id="tab-referral"
-    class="tab-content hidden space-y-5"
-  >
-
-    <div class="border-b border-slate-800 pb-3">
-
-      <h2 class="text-lg md:text-xl font-bold text-white">
-        রেফারেল ও প্রোফাইল
-      </h2>
-
-      <p class="text-xs text-slate-400">
-        আপনার account information
-      </p>
-
-    </div>
-
-
-    <!-- Referral -->
-    <div
-      class="glass-card p-5 rounded-2xl border border-brand-500/30"
-    >
-
-      <h3 class="font-bold text-white text-sm sm:text-base">
-        আপনার রেফারেল কোড
-      </h3>
-
-      <div
-        class="bg-slate-900 p-3 rounded-xl border border-slate-800 flex items-center justify-between gap-2 mt-3"
-      >
-
-        <span
-          id="user-ref-code-display"
-          class="font-mono font-bold text-amber-300"
-        >
-          EARN000000
-        </span>
-
-        <button
-          onclick="copyReferralLink()"
-          class="bg-brand-600 hover:bg-brand-500 text-slate-950 font-bold px-3 py-1.5 rounded-lg text-xs"
-        >
-
-          <i class="fa-solid fa-copy"></i>
-
-          কপি
-
-        </button>
-
-      </div>
-
-
-      <div class="pt-3 mt-3 border-t border-slate-800">
-
-        <label class="block text-xs text-slate-300 mb-1">
-          রেফার কোড
-        </label>
-
-        <div class="flex space-x-2 space-x-reverse">
-
-          <input
-            type="text"
-            id="refer-input-code"
-            placeholder="রেফার কোড লিখুন"
-            class="flex-1 bg-slate-900 border border-slate-700 rounded-xl px-3 py-1.5 text-xs text-white"
-          >
-
-          <button
-            onclick="submitReferralCode()"
-            class="bg-slate-800 text-slate-200 font-bold px-4 py-1.5 rounded-xl text-xs"
-          >
-            সাবমিট
-          </button>
-
-        </div>
-
-      </div>
-
-    </div>
-
-
-    <!-- Profile -->
-    <div class="glass-card p-5 rounded-2xl">
-
-      <h3 class="font-bold text-white mb-3">
-        প্রোফাইল তথ্য
-      </h3>
-
-      <div class="flex items-center space-x-3.5 space-x-reverse mb-5">
-
-        <img
-          id="profile-page-avatar"
-          src="https://api.dicebear.com/7.x/bottts/svg?seed=user"
-          class="w-14 h-14 rounded-full border-2 border-brand-500 bg-slate-800"
-        >
-
-        <div>
-
-          <h4
-            id="profile-page-name"
-            class="font-bold text-base text-white"
-          >
-            ব্যবহারকারী
-          </h4>
-
-          <p
-            id="profile-page-email"
-            class="text-xs text-slate-400"
-          >
-            user@erning.com
-          </p>
-
-          <span
-            id="profile-user-id"
-            class="inline-block text-[10px] bg-slate-800 text-slate-400 px-2 py-0.5 rounded mt-1 font-mono"
-          >
-            UID: loading...
-          </span>
-
-        </div>
-
-      </div>
-
-
-      <button
-        onclick="handleLogout()"
-        class="w-full bg-red-500/10 hover:bg-red-500/20 text-red-400 border border-red-500/30 font-bold py-2 rounded-xl text-xs"
-      >
-
-        <i class="fa-solid fa-right-from-bracket"></i>
-
-        লগআউট করুন
-
-      </button>
-
-    </div>
-
-
-    <!-- Policy -->
-    <div class="glass-card p-5 rounded-2xl">
-
-      <h3 class="font-bold text-white mb-1.5 text-sm">
-        নিয়মাবলী
-      </h3>
-
-      <p class="text-xs text-slate-400 leading-relaxed">
-        একাধিক account, fake activity এবং invalid traffic ব্যবহার করা যাবে না।
-      </p>
-
-    </div>
-
-  </section>
-
-</main>
-
-
-<!-- ========================================================= -->
-<!-- BOTTOM NAV -->
-<!-- ========================================================= -->
-
-<nav
-  class="fixed bottom-0 left-0 right-0 z-40 bg-slate-900/95 backdrop-blur-lg border-t border-slate-800 py-2 px-4 md:hidden"
->
-
-  <div class="flex items-center justify-around max-w-md mx-auto">
-
-    <button
-      onclick="switchTab('tab-dashboard')"
-      id="nav-btn-dashboard"
-      class="nav-tab-item flex flex-col items-center text-brand-500"
-    >
-
-      <i class="fa-solid fa-house text-lg"></i>
-
-      <span class="text-[10px] font-semibold mt-1">
-        হোম
-      </span>
-
-    </button>
-
-
-    <button
-      onclick="switchTab('tab-tasks')"
-      id="nav-btn-tasks"
-      class="nav-tab-item flex flex-col items-center text-slate-400"
-    >
-
-      <i class="fa-solid fa-list-check text-lg"></i>
-
-      <span class="text-[10px] font-semibold mt-1">
-        টাস্ক
-      </span>
-
-    </button>
-
-
-    <button
-      onclick="switchTab('tab-wallet')"
-      id="nav-btn-wallet"
-      class="nav-tab-item flex flex-col items-center text-slate-400"
-    >
-
-      <i class="fa-solid fa-wallet text-lg"></i>
-
-      <span class="text-[10px] font-semibold mt-1">
-        ওয়ালেট
-      </span>
-
-    </button>
-
-
-    <button
-      onclick="switchTab('tab-referral')"
-      id="nav-btn-referral"
-      class="nav-tab-item flex flex-col items-center text-slate-400"
-    >
-
-      <i class="fa-solid fa-user-group text-lg"></i>
-
-      <span class="text-[10px] font-semibold mt-1">
-        প্রোফাইল
-      </span>
-
-    </button>
-
-  </div>
-
-</nav>
-
-
-<!-- ========================================================= -->
-<!-- LOGIN MODAL -->
-<!-- ========================================================= -->
-
-<div
-  id="login-modal"
-  class="fixed inset-0 z-50 hidden bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-4"
->
-
-  <div
-    class="glass-card max-w-md w-full p-6 rounded-2xl border border-brand-500/30 relative"
-  >
-
-    <button
-      onclick="closeLoginModal()"
-      class="absolute top-4 right-4 text-slate-400 hover:text-white text-lg"
-    >
-
-      <i class="fa-solid fa-xmark"></i>
-
-    </button>
-
-
-    <div class="text-center mb-5">
-
-      <div
-        class="w-12 h-12 rounded-2xl bg-gradient-to-tr from-brand-600 to-emerald-400 flex items-center justify-center mx-auto mb-2.5"
-      >
-
-        <i class="fa-solid fa-user-check text-slate-950 text-xl"></i>
-
-      </div>
-
-      <h3 class="font-bold text-lg text-white">
-        একাউন্টে প্রবেশ করুন
-      </h3>
-
-      <p class="text-xs text-slate-400 mt-0.5">
-        আপনার data Firebase-এ সংরক্ষণ করা হবে
-      </p>
-
-    </div>
-
-
-    <div class="space-y-3.5">
-
-      <!-- Google -->
-      <button
-        onclick="handleGoogleLogin()"
-        class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-2.5 px-4 rounded-xl text-xs border border-slate-700 flex items-center justify-center space-x-2 space-x-reverse"
-      >
-
-        <i class="fa-brands fa-google text-red-400 text-base"></i>
-
-        <span>
-          গুগল দিয়ে প্রবেশ করুন
-        </span>
-
-      </button>
-
-
-      <div class="flex items-center my-2">
-
-        <div class="flex-1 border-t border-slate-800"></div>
-
-        <span class="px-2 text-[10px] text-slate-500">
-          অথবা
-        </span>
-
-        <div class="flex-1 border-t border-slate-800"></div>
-
-      </div>
-
-
-      <!-- Anonymous -->
-      <form
-        onsubmit="loginWithGuest(event)"
-        class="space-y-2.5"
-      >
-
-        <label class="block text-xs text-slate-400">
-          আপনার নাম
-        </label>
-
-        <input
-          type="text"
-          id="quick-login-name"
-          placeholder="যেমন: আব্দুর রহমান"
-          required
-          class="w-full bg-slate-900 border border-slate-700 rounded-xl px-3.5 py-2 text-xs text-white"
-        >
-
-        <button
-          type="submit"
-          class="w-full bg-brand-600 hover:bg-brand-500 text-slate-950 font-bold py-2.5 rounded-xl text-xs"
-        >
-
-          <i class="fa-solid fa-arrow-right-to-bracket"></i>
-
-          প্রবেশ করুন
-
-        </button>
-
-      </form>
-
-    </div>
-
-  </div>
-
-</div>
-
-
-<!-- Toast -->
-<div
-  id="toast-msg"
-  class="fixed top-16 left-1/2 -translate-x-1/2 z-[100] hidden bg-slate-900 text-white border border-brand-500/40 px-5 py-2.5 rounded-full shadow-2xl text-xs font-semibold"
->
-
-  <i class="fa-solid fa-circle-check text-brand-400"></i>
-
-  <span id="toast-text">
-    বার্তা
-  </span>
-
-</div>
-
-
-<!-- ========================================================= -->
-<!-- FIREBASE APPLICATION -->
-<!-- ========================================================= -->
-
-<script type="module">
-
-/* =========================================================
-   FIREBASE IMPORTS
-========================================================= */
-
-import {
-  initializeApp
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
-
-import {
-  getAuth,
-  GoogleAuthProvider,
-  signInWithPopup,
-  signInAnonymously,
-  signOut,
-  onAuthStateChanged,
-  setPersistence,
-  browserLocalPersistence
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
-
-import {
-  getFirestore,
-  doc,
-  setDoc,
-  getDoc,
-  updateDoc,
-  addDoc,
-  collection,
-  query,
-  orderBy,
-  limit,
-  getDocs,
-  serverTimestamp
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
-
-import {
-  getDatabase,
-  ref,
-  set,
-  update,
-  get
-} from "https://www.gstatic.com/firebasejs/11.6.1/firebase-database.js";
-
-
-/* =========================================================
-   FIREBASE CONFIG
-========================================================= */
-
-const firebaseConfig = {
-
-  apiKey: "AIzaSyDv0VBjW7qEXT-ZC2tt4uQixnGfDhs2Lc0",
-
-  authDomain:
-    "erning-344b8.firebaseapp.com",
-
-  projectId:
-    "erning-344b8",
-
-  storageBucket:
-    "erning-344b8.firebasestorage.app",
-
-  messagingSenderId:
-    "69804884240",
-
-  appId:
-    "1:69804884240:web:2e2ea56642c937b15ae595",
-
-  databaseURL:
-    "https://erning-344b8-default-rtdb.firebaseio.com"
-
-};
-
-
-/* =========================================================
-   INITIALIZE FIREBASE
-========================================================= */
-
-let app;
-let auth;
-let db;
-let rtdb;
-
-try {
-
-  app = initializeApp(firebaseConfig);
-
-  auth = getAuth(app);
-
-  db = getFirestore(app);
-
-  rtdb = getDatabase(app);
-
-  setPersistence(
-    auth,
-    browserLocalPersistence
-  ).catch(console.warn);
-
-  console.log("Firebase initialized successfully");
-
-} catch (error) {
-
-  console.error(
-    "Firebase initialization error:",
-    error
-  );
-
-}
-
-
-/* =========================================================
-   LOCAL STORAGE
-========================================================= */
-
-const LOCAL_STORE_KEY =
-  "takaearn_user_profile_v6";
-
-const LOCAL_TX_KEY =
-  "takaearn_transactions_v6";
-
-const DEVICE_LOCK_KEY =
-  "takaearn_bound_device_uid";
-
-const DEVICE_ID_KEY =
-  "takaearn_installation_id_v1";
-
-
-/* =========================================================
-   CURRENT USER
-========================================================= */
-
-let currentUserProfile = null;
-
-let firebaseUser = null;
-
-let deviceInstallationId = null;
-
-
-/* =========================================================
-   DEVICE ID
-========================================================= */
-
-function generateRandomId(length = 32) {
-
-  const chars =
-    "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789";
-
-  let result = "";
-
-  for (let i = 0; i < length; i++) {
-
-    result +=
-      chars.charAt(
-        Math.floor(
-          Math.random() * chars.length
-        )
-      );
-
-  }
-
-  return result;
-
-}
-
-
-/*
-  Browser installation ID.
-
-  এটি server-side device binding-এর key হিসেবে ব্যবহার হবে।
-*/
-
-function getDeviceInstallationId() {
-
-  try {
-
-    let id =
-      localStorage.getItem(
-        DEVICE_ID_KEY
-      );
-
-    if (!id) {
-
-      id =
-        generateRandomId(40);
-
-      localStorage.setItem(
-        DEVICE_ID_KEY,
-        id
-      );
-
-    }
-
-    return id;
-
-  } catch (error) {
-
-    console.warn(
-      "Device ID storage error:",
-      error
-    );
-
-    return generateRandomId(40);
-
-  }
-
-}
-
-
-deviceInstallationId =
-  getDeviceInstallationId();
-
-
-/* =========================================================
-   LOCAL PROFILE
-========================================================= */
-
-function getLocalProfile() {
-
-  try {
-
-    const saved =
-      localStorage.getItem(
-        LOCAL_STORE_KEY
-      );
-
-    if (saved) {
-
-      const parsed =
-        JSON.parse(saved);
-
-      if (
-        parsed &&
-        typeof parsed === "object"
-      ) {
-
-        return parsed;
-
-      }
-
-    }
-
-  } catch (e) {}
-
-  return {
-
-    uid: "",
-
-    name: "ব্যবহারকারী",
-
-    email: "user@erning.com",
-
-    photoURL:
-      "https://api.dicebear.com/7.x/bottts/svg?seed=user",
-
-    coins: 0,
-
-    totalEarned: 0,
-
-    referralCode: "",
-
-    referredBy: "",
-
-    referralCount: 0,
-
-    lastCheckinDate: "",
-
-    isLoggedIn: false,
-
-    status: "active",
-
-    createdAt:
-      new Date().toISOString()
-
-  };
-
-}
-
-
-currentUserProfile =
-  getLocalProfile();
-
-
-/* =========================================================
-   SAVE LOCAL
-========================================================= */
-
-function saveLocalProfile(profile) {
-
-  try {
-
-    localStorage.setItem(
-      LOCAL_STORE_KEY,
-      JSON.stringify(profile)
-    );
-
-  } catch (e) {
-
-    console.warn(
-      "Local save failed",
-      e
-    );
-
-  }
-
-}
-
-
-/* =========================================================
-   DEVICE LOCAL LOCK
-========================================================= */
-
-function isDeviceLockedToOtherAccount(uid) {
-
-  const boundUid =
-    localStorage.getItem(
-      DEVICE_LOCK_KEY
-    );
-
-  return (
-    boundUid &&
-    boundUid !== uid
-  );
-
-}
-
-
-function lockDeviceToAccount(uid) {
-
-  const boundUid =
-    localStorage.getItem(
-      DEVICE_LOCK_KEY
-    );
-
-  if (!boundUid) {
-
-    localStorage.setItem(
-      DEVICE_LOCK_KEY,
-      uid
-    );
-
-    return true;
-
-  }
-
-  return boundUid === uid;
-
-}
-
-
-/* =========================================================
-   FIRESTORE DEVICE LOCK
-========================================================= */
-
-async function getFirestoreDeviceBinding() {
-
-  if (!db || !deviceInstallationId) {
-
-    return null;
-
-  }
-
-  try {
-
-    const deviceRef =
-      doc(
-        db,
-        "deviceBindings",
-        deviceInstallationId
-      );
-
-    const snap =
-      await getDoc(deviceRef);
-
-    if (snap.exists()) {
-
-      return snap.data();
-
-    }
-
-  } catch (error) {
-
-    console.error(
-      "Device binding read error:",
-      error
-    );
-
-  }
-
-  return null;
-
-}
-
-
-/* =========================================================
-   RTDB DEVICE LOCK
-========================================================= */
-
-async function getRealtimeDeviceBinding() {
-
-  if (!rtdb || !deviceInstallationId) {
-
-    return null;
-
-  }
-
-  try {
-
-    const deviceRef =
-      ref(
-        rtdb,
-        "deviceBindings/" +
-        deviceInstallationId
-      );
-
-    const snap =
-      await get(deviceRef);
-
-    if (snap.exists()) {
-
-      return snap.val();
-
-    }
-
-  } catch (error) {
-
-    console.error(
-      "RTDB device binding read error:",
-      error
-    );
-
-  }
-
-  return null;
-
-}
-
-
-/* =========================================================
-   CHECK DEVICE BINDING
-========================================================= */
-
-async function checkDeviceBinding(uid) {
-
-  if (!uid) {
-
-    return {
-      allowed: false,
-      reason: "INVALID_UID"
-    };
-
-  }
-
-
-  /* Local fast check */
-
-  if (
-    isDeviceLockedToOtherAccount(
-      uid
-    )
-  ) {
-
-    return {
-      allowed: false,
-      reason: "LOCAL_OTHER_ACCOUNT"
-    };
-
-  }
-
-
-  /*
-    Firebase authoritative checks
-  */
-
-  const [
-    firestoreBinding,
-    realtimeBinding
-  ] = await Promise.all([
-    getFirestoreDeviceBinding(),
-    getRealtimeDeviceBinding()
-  ]);
-
-
-  const firestoreUid =
-    firestoreBinding?.uid || "";
-
-  const realtimeUid =
-    realtimeBinding?.uid || "";
-
-
-  /*
-    Firestore binding থাকলে
-    সেটিই check করা হবে।
-  */
-
-  if (
-    firestoreUid &&
-    firestoreUid !== uid
-  ) {
-
-    return {
-      allowed: false,
-      reason: "FIRESTORE_OTHER_ACCOUNT",
-      boundUid: firestoreUid
-    };
-
-  }
-
-
-  /*
-    RTDB binding থাকলে সেটিও check করা হবে।
-  */
-
-  if (
-    realtimeUid &&
-    realtimeUid !== uid
-  ) {
-
-    return {
-      allowed: false,
-      reason: "RTDB_OTHER_ACCOUNT",
-      boundUid: realtimeUid
-    };
-
-  }
-
-
-  return {
-    allowed: true,
-    reason: "OK"
-  };
-
-}
-
-
-/* =========================================================
-   CREATE DEVICE BINDING
-========================================================= */
-
-async function bindDeviceToAccount(uid, profile) {
-
-  if (
-    !uid ||
-    !deviceInstallationId
-  ) {
-
-    return false;
-
-  }
-
-
-  /*
-    প্রথমে existing binding check
-  */
-
-  const check =
-    await checkDeviceBinding(
-      uid
-    );
-
-
-  if (!check.allowed) {
-
-    return false;
-
-  }
-
-
-  const bindingData = {
-
-    deviceId:
-      deviceInstallationId,
-
-    uid:
-      uid,
-
-    name:
-      profile?.name ||
-      "ব্যবহারকারী",
-
-    createdAtClient:
-      new Date().toISOString(),
-
-    updatedAt:
-      Date.now(),
-
-    active:
-      true
-
-  };
-
-
-  try {
-
-    /*
-      Firestore
-    */
-
-    if (db) {
-
-      const deviceRef =
-        doc(
-          db,
-          "deviceBindings",
-          deviceInstallationId
-        );
-
-      const existing =
-        await getDoc(
-          deviceRef
-        );
-
-
-      if (
-        existing.exists() &&
-        existing.data()?.uid &&
-        existing.data()?.uid !== uid
-      ) {
-
-        return false;
-
-      }
-
-
-      await setDoc(
-        deviceRef,
-        bindingData,
-        {
-          merge: true
-        }
-      );
-
-    }
-
-
-    /*
-      Realtime Database
-    */
-
-    if (rtdb) {
-
-      const deviceRef =
-        ref(
-          rtdb,
-          "deviceBindings/" +
-          deviceInstallationId
-        );
-
-
-      const existing =
-        await get(
-          deviceRef
-        );
-
-
-      if (
-        existing.exists() &&
-        existing.val()?.uid &&
-        existing.val()?.uid !== uid
-      ) {
-
-        return false;
-
-      }
-
-
-      await set(
-        deviceRef,
-        bindingData
-      );
-
-    }
-
-
-    /*
-      Local backup lock
-    */
-
-    localStorage.setItem(
-      DEVICE_LOCK_KEY,
-      uid
-    );
-
-
-    return true;
-
-  } catch (error) {
-
-    console.error(
-      "Device binding create error:",
-      error
-    );
-
-    /*
-      Firebase rules permission না থাকলে
-      server binding সফল হবে না।
-    */
-
-    return false;
-
-  }
-
-}
-
-
-/* =========================================================
-   FIRESTORE USER SAVE
-========================================================= */
-
-async function saveUserToFirestore(profile) {
-
-  if (!db || !profile?.uid) {
-
-    return false;
-
-  }
-
-  try {
-
-    const userRef =
-      doc(
-        db,
-        "users",
-        profile.uid
-      );
-
-    await setDoc(
-      userRef,
-      {
-
-        uid:
-          profile.uid,
-
-        name:
-          profile.name || "ব্যবহারকারী",
-
-        email:
-          profile.email || "",
-
-        photoURL:
-          profile.photoURL || "",
-
-        coins:
-          Number(profile.coins || 0),
-
-        totalEarned:
-          Number(profile.totalEarned || 0),
-
-        referralCode:
-          profile.referralCode || "",
-
-        referredBy:
-          profile.referredBy || "",
-
-        referralCount:
-          Number(profile.referralCount || 0),
-
-        lastCheckinDate:
-          profile.lastCheckinDate || "",
-
-        status:
-          profile.status || "active",
-
-        updatedAt:
-          serverTimestamp(),
-
-        createdAt:
-          profile.createdAt ||
-          new Date().toISOString()
-
-      },
-
-      {
-        merge: true
-      }
-
-    );
-
-    return true;
-
-  } catch (error) {
-
-    console.error(
-      "Firestore user save error:",
-      error
-    );
-
-    return false;
-
-  }
-
-}
-
-
-/* =========================================================
-   REALTIME DATABASE USER SAVE
-========================================================= */
-
-async function saveUserToRealtimeDB(profile) {
-
-  if (!rtdb || !profile?.uid) {
-
-    return false;
-
-  }
-
-  try {
-
-    const userRef =
-      ref(
-        rtdb,
-        "users/" + profile.uid
-      );
-
-    await update(
-      userRef,
-      {
-
-        uid:
-          profile.uid,
-
-        name:
-          profile.name || "ব্যবহারকারী",
-
-        email:
-          profile.email || "",
-
-        photoURL:
-          profile.photoURL || "",
-
-        coins:
-          Number(profile.coins || 0),
-
-        totalEarned:
-          Number(profile.totalEarned || 0),
-
-        referralCode:
-          profile.referralCode || "",
-
-        referredBy:
-          profile.referredBy || "",
-
-        referralCount:
-          Number(profile.referralCount || 0),
-
-        lastCheckinDate:
-          profile.lastCheckinDate || "",
-
-        status:
-          profile.status || "active",
-
-        updatedAt:
-          Date.now(),
-
-        createdAt:
-          profile.createdAt ||
-          new Date().toISOString()
-
-      }
-
-    );
-
-    return true;
-
-  } catch (error) {
-
-    console.error(
-      "Realtime Database user save error:",
-      error
-    );
-
-    return false;
-
-  }
-
-}
-
-
-/* =========================================================
-   SAVE USER BOTH DATABASES
-========================================================= */
-
-async function syncUserToFirebase(profile) {
-
-  saveLocalProfile(profile);
-
-  await Promise.allSettled([
-
-    saveUserToFirestore(profile),
-
-    saveUserToRealtimeDB(profile)
-
-  ]);
-
-}
-
-
-/* =========================================================
-   LOAD FIRESTORE USER
-========================================================= */
-
-async function loadUserFromFirestore(uid) {
-
-  if (!db || !uid) {
-
-    return null;
-
-  }
-
-  try {
-
-    const userRef =
-      doc(
-        db,
-        "users",
-        uid
-      );
-
-    const snap =
-      await getDoc(userRef);
-
-    if (snap.exists()) {
-
-      return snap.data();
-
-    }
-
-  } catch (error) {
-
-    console.error(
-      "Firestore load error:",
-      error
-    );
-
-  }
-
-  return null;
-
-}
-
-
-/* =========================================================
-   LOAD RTDB USER
-========================================================= */
-
-async function loadUserFromRealtimeDB(uid) {
-
-  if (!rtdb || !uid) {
-
-    return null;
-
-  }
-
-  try {
-
-    const userRef =
-      ref(
-        rtdb,
-        "users/" + uid
-      );
-
-    const snap =
-      await get(userRef);
-
-    if (snap.exists()) {
-
-      return snap.val();
-
-    }
-
-  } catch (error) {
-
-    console.error(
-      "RTDB load error:",
-      error
-    );
-
-  }
-
-  return null;
-
-}
-
-
-/* =========================================================
-   MERGE USER DATA
-========================================================= */
-
-function mergeUserData(
-  localData,
-  firestoreData,
-  rtdbData,
-  firebaseUserData
-) {
-
-  const sources = [
-    localData || {},
-    firestoreData || {},
-    rtdbData || {},
-    firebaseUserData || {}
-  ];
-
-  const merged = {};
-
-  for (const source of sources) {
-
-    Object.keys(source).forEach(key => {
-
-      if (
-        source[key] !== undefined &&
-        source[key] !== null
-      ) {
-
-        merged[key] =
-          source[key];
-
-      }
-
-    });
-
-  }
-
-
-  merged.uid =
-    firebaseUserData?.uid ||
-    firestoreData?.uid ||
-    rtdbData?.uid ||
-    localData?.uid ||
-    "";
-
-
-  merged.coins =
-    Number(
-      firestoreData?.coins ??
-      rtdbData?.coins ??
-      localData?.coins ??
-      0
-    );
-
-
-  merged.totalEarned =
-    Number(
-      firestoreData?.totalEarned ??
-      rtdbData?.totalEarned ??
-      localData?.totalEarned ??
-      0
-    );
-
-
-  merged.referralCount =
-    Number(
-      firestoreData?.referralCount ??
-      rtdbData?.referralCount ??
-      localData?.referralCount ??
-      0
-    );
-
-
-  merged.isLoggedIn =
-    true;
-
-
-  merged.status =
-    merged.status ||
-    "active";
-
-
-  return merged;
-
-}
-
-
-/* =========================================================
-   LOAD / CREATE FIREBASE USER
-========================================================= */
-
-async function loadOrCreateFirebaseProfile(user) {
-
-  if (!user) return;
-
-  firebaseUser = user;
-
-  /*
-    IMPORTANT AUTH LOGIC:
-    Device binding শুধু NEW ACCOUNT তৈরি করার সময় check হবে।
-    Existing account login কখনো device lock-এর কারণে block হবে না।
-  */
-
-  const local = getLocalProfile();
-
-  const [firestore, realtime] = await Promise.all([
-    loadUserFromFirestore(user.uid),
-    loadUserFromRealtimeDB(user.uid)
-  ]);
-
-  /* UID-এর profile যেকোনো একটি database-এ থাকলে এটি existing account। */
-  const existingAccount = !!firestore || !!realtime;
-
-  /* NEW account হলে তবেই device lock check হবে। */
-  if (!existingAccount) {
-
-    const deviceCheck = await checkDeviceBinding(user.uid);
-
-    if (!deviceCheck.allowed) {
-
-      console.error(
-        "New account blocked by device binding:",
-        deviceCheck
-      );
-
-      try { await signOut(auth); } catch (e) {}
-
-      showToast(
-        "এই ডিভাইসে আগে থেকেই একটি account আছে। নতুন account তৈরি করা যাবে না।"
-      );
-
-      return;
-    }
-  }
-
-  const firebaseBasicData = {
-
-    uid: user.uid,
-
-    name:
-      user.displayName ||
-      firestore?.name ||
-      realtime?.name ||
-      local.name ||
-      "ব্যবহারকারী",
-
-    email:
-      user.email ||
-      firestore?.email ||
-      realtime?.email ||
-      local.email ||
-      "",
-
-    photoURL:
-      user.photoURL ||
-      firestore?.photoURL ||
-      realtime?.photoURL ||
-      local.photoURL ||
-      (
-        "https://api.dicebear.com/7.x/bottts/svg?seed=" +
-        user.uid
-      )
-  };
-
-  currentUserProfile = mergeUserData(
-    local,
-    firestore,
-    realtime,
-    firebaseBasicData
-  );
-
-  if (!currentUserProfile.referralCode) {
-    currentUserProfile.referralCode = generateReferralCode(user.uid);
-  }
-
-  if (!currentUserProfile.createdAt) {
-    currentUserProfile.createdAt = new Date().toISOString();
-  }
-
-  currentUserProfile.isLoggedIn = true;
-
-  /*
-    NEW account-এর জন্য device binding তৈরি হবে।
-    Existing account login-এর সময় binding পরিবর্তন করা হবে না।
-  */
-  if (!existingAccount) {
-
-    const bound = await bindDeviceToAccount(
-      user.uid,
-      currentUserProfile
-    );
-
-    if (!bound) {
-
-      try { await signOut(auth); } catch (e) {}
-
-      currentUserProfile.isLoggedIn = false;
-      saveLocalProfile(currentUserProfile);
-      updateDashboardUI(currentUserProfile);
-
-      showToast(
-        "এই ডিভাইসে আগে থেকেই একটি account আছে। নতুন account তৈরি করা যাবে না।"
-      );
-
-      return;
-    }
-  }
-
-  saveLocalProfile(currentUserProfile);
-
-  await syncUserToFirebase(currentUserProfile);
-
-  updateDashboardUI(currentUserProfile);
-
-  await loadTransactionHistory();
-
-  closeLoginModal();
-
-  showToast(
-    existingAccount
-      ? "Login সফল হয়েছে!"
-      : "নতুন account সফলভাবে তৈরি হয়েছে!"
-  );
-
-  console.log(
-    "User data loaded successfully",
-    { existingAccount, uid: currentUserProfile.uid }
-  );
-}
-
-/* =========================================================
-   AUTH STATE
-========================================================= */
-
-if (auth) {
-
-  onAuthStateChanged(
-    auth,
-    async user => {
-
-      if (user) {
-
-        try {
-
-          await loadOrCreateFirebaseProfile(
-            user
-          );
-
-        } catch (error) {
-
-          console.error(
-            "Auth profile load error:",
-            error
-          );
-
-          showToast(
-            "Account load করতে সমস্যা হয়েছে!"
-          );
-
-        }
-
-      } else {
-
-        currentUserProfile =
-          getLocalProfile();
-
-        currentUserProfile.isLoggedIn =
-          false;
-
-        saveLocalProfile(
-          currentUserProfile
-        );
-
-        updateDashboardUI(
-          currentUserProfile
-        );
-
-      }
-
-    }
-  );
-
-}
-
-
-/* =========================================================
-   UI UPDATE
-========================================================= */
-
-window.updateDashboardUI =
-function(profile) {
-
-  if (!profile) return;
-
-
-  const coins =
-    Number(profile.coins || 0);
-
-
-  const headerCoinEl =
-    document.getElementById(
-      "header-user-coins"
-    );
-
-
-  const dashCoinEl =
-    document.getElementById(
-      "dash-coins"
-    );
-
-
-  if (headerCoinEl) {
-
-    headerCoinEl.innerText =
-      coins.toLocaleString();
-
-  }
-
-
-  if (dashCoinEl) {
-
-    dashCoinEl.innerText =
-      coins.toLocaleString();
-
-  }
-
-
-  const bdt =
-    (coins / 100).toFixed(2);
-
-
-  const dashBdtEl =
-    document.getElementById(
-      "dash-bdt"
-    );
-
-
-  if (dashBdtEl) {
-
-    dashBdtEl.innerText =
-      `≈ ৳${bdt} BDT`;
-
-  }
-
-
-  const total =
-    Number(
-      profile.totalEarned || 0
-    );
-
-
-  const totalEl =
-    document.getElementById(
-      "dash-total-earned"
-    );
-
-
-  if (totalEl) {
-
-    totalEl.innerText =
-      total.toLocaleString();
-
-  }
-
-
-  const referralEl =
-    document.getElementById(
-      "dash-referrals"
-    );
-
-
-  if (referralEl) {
-
-    referralEl.innerText =
-      Number(
-        profile.referralCount || 0
-      ).toLocaleString();
-
-  }
-
-
-  const name =
-    profile.name ||
-    "ব্যবহারকারী";
-
-
-  document.getElementById(
-    "dash-user-name"
-  ).innerText =
-    name;
-
-
-  document.getElementById(
-    "header-user-name"
-  ).innerText =
-    name;
-
-
-  document.getElementById(
-    "profile-page-name"
-  ).innerText =
-    name;
-
-
-  document.getElementById(
-    "profile-page-email"
-  ).innerText =
-    profile.email ||
-    "user@erning.com";
-
-
-  document.getElementById(
-    "profile-user-id"
-  ).innerText =
-    "UID: " +
-    (profile.uid || "loading");
-
-
-  document.getElementById(
-    "user-ref-code-display"
-  ).innerText =
-    profile.referralCode ||
-    "EARN000000";
-
-
-  if (profile.photoURL) {
-
-    document.getElementById(
-      "user-avatar-img"
-    ).src =
-      profile.photoURL;
-
-
-    document.getElementById(
-      "profile-page-avatar"
-    ).src =
-      profile.photoURL;
-
-  }
-
-
-  if (profile.isLoggedIn) {
-
-    document.getElementById(
-      "login-btn"
-    ).classList.add(
-      "hidden"
-    );
-
-
-    document.getElementById(
-      "user-avatar-btn"
-    ).classList.remove(
-      "hidden"
-    );
-
-
-    document.getElementById(
-      "account-status-label"
-    ).innerText =
-      "লগইন সক্রিয়";
-
-  } else {
-
-    document.getElementById(
-      "login-btn"
-    ).classList.remove(
-      "hidden"
-    );
-
-
-    document.getElementById(
-      "user-avatar-btn"
-    ).classList.add(
-      "hidden"
-    );
-
-
-    document.getElementById(
-      "account-status-label"
-    ).innerText =
-      "মেহমান মোড";
-
-  }
-
-
-  /* Daily */
-
-  const today =
-    new Date()
-      .toISOString()
-      .split("T")[0];
-
-
-  const dailyBtn =
-    document.getElementById(
-      "daily-checkin-btn"
-    );
-
-
-  const dailyText =
-    document.getElementById(
-      "daily-btn-text"
-    );
-
-
-  if (
-    profile.lastCheckinDate ===
-    today
-  ) {
-
-    dailyBtn.disabled =
-      true;
-
-
-    dailyBtn.className =
-      "shrink-0 bg-slate-800 text-slate-500 font-bold px-5 py-3 rounded-xl flex items-center justify-center space-x-2 space-x-reverse cursor-not-allowed border border-slate-700";
-
-
-    dailyText.innerText =
-      "আজকের বোনাস নেওয়া হয়েছে";
-
-  } else {
-
-    dailyBtn.disabled =
-      false;
-
-
-    dailyBtn.className =
-      "shrink-0 bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-400 hover:to-amber-500 active:scale-95 text-slate-950 font-bold px-5 py-3 rounded-xl transition-all shadow-lg shadow-amber-500/20 flex items-center justify-center space-x-2 space-x-reverse cursor-pointer";
-
-
-    dailyText.innerText =
-      "ডেইলি চেক-ইন (+১০০ পয়েন্ট)";
-
-  }
-
-};
-
-
-/* =========================================================
-   LOGIN MODAL
-========================================================= */
-
-window.openLoginModal =
-function() {
-
-  document
-    .getElementById(
-      "login-modal"
-    )
-    .classList.remove(
-      "hidden"
-    );
-
-};
-
-
-window.closeLoginModal =
-function() {
-
-  document
-    .getElementById(
-      "login-modal"
-    )
-    .classList.add(
-      "hidden"
-    );
-
-};
-
-
-/* =========================================================
-   GOOGLE LOGIN
-========================================================= */
-
-window.handleGoogleLogin =
-async function() {
-
-  if (!auth) {
-    showToast("Firebase চালু হয়নি!");
-    return;
-  }
-
-  /*
-    IMPORTANT:
-    এখানে DEVICE_LOCK_KEY আগে check করা যাবে না।
-    প্রথমে Google account নির্বাচন/sign-in হবে। তারপর
-    loadOrCreateFirebaseProfile() UID দেখে বুঝবে accountটি
-    আগে থেকেই আছে নাকি নতুন।
-  */
-
-  try {
-
-    const provider = new GoogleAuthProvider();
-
-    const result = await signInWithPopup(
-      auth,
-      provider
-    );
-
-    console.log(
-      "Google account selected:",
-      result.user.uid,
-      result.user.email || ""
-    );
-
-    /*
-      onAuthStateChanged ইতিমধ্যেই profile load করবে।
-      Existing account হলে login allow হবে।
-      New account হলে device lock check হবে।
-    */
-
-  } catch (error) {
-
-    console.error(
-      "Google login error:",
-      error
-    );
-
-    if (error?.code === "auth/popup-closed-by-user") {
-      showToast("Google login বাতিল করা হয়েছে।");
-      return;
-    }
-
-    if (error?.code === "auth/popup-blocked") {
-      showToast("Browser popup block করেছে। Popup permission দিন।");
-      return;
-    }
-
-    showToast(
-      "Google login ব্যর্থ হয়েছে! আবার চেষ্টা করুন।"
-    );
-  }
-};
-
-/* =========================================================
-   ANONYMOUS LOGIN
-========================================================= */
-
-window.loginWithGuest =
-async function(e) {
-
-  if (e) {
-
-    e.preventDefault();
-
-  }
-
-
-  /*
-    Local device already bound?
-  */
-
-  const localBoundUid =
-    localStorage.getItem(
-      DEVICE_LOCK_KEY
-    );
-
-
-  if (localBoundUid) {
-
-    showToast(
-      "এই ডিভাইসে ইতিমধ্যে একটি account যুক্ত আছে!"
-    );
-
-    return;
-
-  }
-
-
-  /*
-    Firebase server binding check
-    নতুন UID এখনো জানা নেই, তাই
-    installation ID-এর binding সরাসরি check করা হবে।
-  */
-
-  const firestoreBinding =
-    await getFirestoreDeviceBinding();
-
-
-  const realtimeBinding =
-    await getRealtimeDeviceBinding();
-
-
-  if (
-    firestoreBinding?.uid ||
-    realtimeBinding?.uid
-  ) {
-
-    showToast(
-      "এই ডিভাইসে আগে থেকেই একটি account যুক্ত আছে!"
-    );
-
-    return;
-
-  }
-
-
-  const input =
-    document
-      .getElementById(
-        "quick-login-name"
-      )
-      .value
-      .trim();
-
-
-  if (!input) {
-
-    showToast(
-      "আপনার নাম লিখুন!"
-    );
-
-    return;
-
-  }
-
-
-  if (!auth) {
-
-    showToast(
-      "Firebase Authentication পাওয়া যায়নি!"
-    );
-
-    return;
-
-  }
-
-
-  try {
-
-    const result =
-      await signInAnonymously(
-        auth
-      );
-
-
-    const user =
-      result.user;
-
-
-    /*
-      UID পাওয়া গেছে।
-      এবার device binding তৈরি হবে।
-    */
-
-    const profile = {
-
-      uid:
-        user.uid,
-
-      name:
-        input,
-
-      email:
-        input
-          .toLowerCase()
-          .replace(/\s+/g, "")
-          + "@erning.com",
-
-      photoURL:
-        "https://api.dicebear.com/7.x/bottts/svg?seed=" +
-        encodeURIComponent(input),
-
-      coins: 0,
-
-      totalEarned: 0,
-
-      referralCode:
-        generateReferralCode(
-          user.uid
-        ),
-
-      referredBy: "",
-
-      referralCount: 0,
-
-      lastCheckinDate: "",
-
-      isLoggedIn: true,
-
-      status: "active",
-
-      createdAt:
-        new Date().toISOString()
-
-    };
-
-
-    const bound =
-      await bindDeviceToAccount(
-        user.uid,
-        profile
-      );
-
-
-    if (!bound) {
-
-      await signOut(auth);
-
-      showToast(
-        "এই ডিভাইসে অন্য account আগে থেকেই যুক্ত!"
-      );
-
-      return;
-
-    }
-
-
-    currentUserProfile =
-      profile;
-
-
-    saveLocalProfile(
-      currentUserProfile
-    );
-
-
-    await syncUserToFirebase(
-      currentUserProfile
-    );
-
-
-    closeLoginModal();
-
-
-    updateDashboardUI(
-      currentUserProfile
-    );
-
-
-    showToast(
-      "সফলভাবে account তৈরি হয়েছে!"
-    );
-
-  } catch (error) {
-
-    console.error(
-      "Anonymous login error:",
-      error
-    );
-
-
-    showToast(
-      "Login ব্যর্থ হয়েছে। Firebase Anonymous Auth চালু করুন।"
-    );
-
-  }
-
-};
-
-
-/* =========================================================
-   ADD EARNINGS
-========================================================= */
-
-async function saveEarning(
-  amount,
-  reason
-) {
-
-  if (!firebaseUser || !db) {
-
-    return null;
-
-  }
-
-
-  try {
-
-    const earningRef =
-      await addDoc(
-        collection(
-          db,
-          "users",
-          firebaseUser.uid,
-          "earnings"
-        ),
-        {
-
-          uid:
-            firebaseUser.uid,
-
-          amount:
-            Number(amount),
-
-          reason:
-            reason || "Reward",
-
-          createdAt:
-            serverTimestamp(),
-
-          createdAtClient:
-            new Date().toISOString()
-
-        }
-      );
-
-
-    if (rtdb) {
-
-      const rtdbEarningRef =
-        ref(
-          rtdb,
-          "earnings/" +
-          firebaseUser.uid +
-          "/" +
-          earningRef.id
-        );
-
-
-      await set(
-        rtdbEarningRef,
-        {
-
-          id:
-            earningRef.id,
-
-          uid:
-            firebaseUser.uid,
-
-          amount:
-            Number(amount),
-
-          reason:
-            reason || "Reward",
-
-          createdAt:
-            Date.now()
-
-        }
-      );
-
-    }
-
-
-    return earningRef.id;
-
-  } catch (error) {
-
-    console.error(
-      "Earning save error:",
-      error
-    );
-
-    return null;
-
-  }
-
-}
-
-
-/* =========================================================
-   ADD COINS
-========================================================= */
-
-window.addCoinsToUser =
-async function(
-  amount,
-  reason
-) {
-
-  if (!firebaseUser) {
-
-    showToast(
-      "আগে Login করুন!"
-    );
-
-    openLoginModal();
-
-    return;
-
-  }
-
-
-  const numVal =
-    Number(amount) || 0;
-
-
-  if (numVal <= 0) return;
-
-
-  currentUserProfile.coins =
-    Number(
-      currentUserProfile.coins || 0
-    ) + numVal;
-
-
-  currentUserProfile.totalEarned =
-    Number(
-      currentUserProfile.totalEarned || 0
-    ) + numVal;
-
-
-  saveLocalProfile(
-    currentUserProfile
-  );
-
-
-  updateDashboardUI(
-    currentUserProfile
-  );
-
-
-  await syncUserToFirebase(
-    currentUserProfile
-  );
-
-
-  await saveEarning(
-    numVal,
-    reason
-  );
-
-
-  playWinSound();
-
-
-  showToast(
-    `+${numVal.toLocaleString()} কয়েন যোগ হয়েছে!`
-  );
-
-};
-
-
-/* =========================================================
-   DAILY CHECK-IN
-========================================================= */
-
-window.claimDailyCheckin =
-async function() {
-
-  if (!firebaseUser) {
-
-    showToast(
-      "ডেইলি বোনাস নিতে Login করুন!"
-    );
-
-    openLoginModal();
-
-    return;
-
-  }
-
-
-  const today =
-    new Date()
-      .toISOString()
-      .split("T")[0];
-
-
-  if (
-    currentUserProfile.lastCheckinDate ===
-    today
-  ) {
-
-    showToast(
-      "আজকের bonus নেওয়া হয়েছে!"
-    );
-
-    return;
-
-  }
-
-
-  currentUserProfile.lastCheckinDate =
-    today;
-
-
-  saveLocalProfile(
-    currentUserProfile
-  );
-
-
-  await window.addCoinsToUser(
-    100,
-    "ডেইলি চেক-ইন বোনাস"
-  );
-
-
-  await syncUserToFirebase(
-    currentUserProfile
-  );
-
-};
-
-
-/* =========================================================
-   WITHDRAWAL
-========================================================= */
-
-window.handleWithdrawalSubmit =
-async function(e) {
-
-  e.preventDefault();
-
-
-  if (!firebaseUser) {
-
-    showToast(
-      "উইথড্র করতে Login করুন!"
-    );
-
-    openLoginModal();
-
-    return;
-
-  }
-
-
-  const method =
-    document.querySelector(
-      'input[name="pay_method"]:checked'
-    ).value;
-
-
-  const accountNo =
-    document
-      .getElementById(
-        "withdraw-account-no"
-      )
-      .value
-      .trim();
-
-
-  const coinAmount =
-    Number(
-      document
-        .getElementById(
-          "withdraw-coin-amount"
-        )
-        .value
-    ) || 0;
-
-
-  const minCoinsMap = {
-
-    Recharge: 2000,
-
-    bKash: 5000,
-
-    Nagad: 5000,
-
-    Rocket: 5000,
-
-    Crypto: 50000,
-
-    Payoneer: 50000
-
-  };
-
-
-  const minRequired =
-    minCoinsMap[method] ||
-    5000;
-
-
-  if (
-    coinAmount <
-    minRequired
-  ) {
-
-    showToast(
-      `সর্বনিম্ন ${minRequired.toLocaleString()} কয়েন প্রয়োজন!`
-    );
-
-    return;
-
-  }
-
-
-  if (
-    coinAmount >
-    Number(
-      currentUserProfile.coins || 0
-    )
-  ) {
-
-    showToast(
-      "আপনার পর্যাপ্ত balance নেই!"
-    );
-
-    return;
-
-  }
-
-
-  const bdtAmount =
-    (coinAmount / 100)
-      .toFixed(2);
-
-
-  const withdrawalId =
-    "WD" +
-    Date.now();
-
-
-  const withdrawalData = {
-
-    id:
-      withdrawalId,
-
-    uid:
-      firebaseUser.uid,
-
-    method:
-      method,
-
-    accountNo:
-      accountNo,
-
-    coins:
-      coinAmount,
-
-    bdtAmount:
-      bdtAmount,
-
-    status:
-      "pending",
-
-    createdAtClient:
-      new Date().toISOString()
-
-  };
-
-
-  try {
-
-    /* Firestore withdrawal */
-
-    await setDoc(
-      doc(
-        db,
-        "withdrawals",
-        withdrawalId
-      ),
-      {
-
-        ...withdrawalData,
-
-        createdAt:
-          serverTimestamp()
-
-      }
-    );
-
-
-    /* Firestore transaction */
-
-    const txRef =
-      await addDoc(
-        collection(
-          db,
-          "users",
-          firebaseUser.uid,
-          "transactions"
-        ),
-        {
-
-          uid:
-            firebaseUser.uid,
-
-          withdrawalId:
-            withdrawalId,
-
-          type:
-            "withdrawal",
-
-          method:
-            method,
-
-          accountNo:
-            accountNo,
-
-          coins:
-            coinAmount,
-
-          bdtAmount:
-            bdtAmount,
-
-          status:
-            "pending",
-
-          createdAt:
-            serverTimestamp(),
-
-          createdAtClient:
-            new Date().toISOString()
-
-        }
-      );
-
-
-    /* RTDB withdrawal */
-
-    if (rtdb) {
-
-      await set(
-        ref(
-          rtdb,
-          "withdrawals/" +
-          firebaseUser.uid +
-          "/" +
-          withdrawalId
-        ),
-        {
-
-          ...withdrawalData,
-
-          createdAt:
-            Date.now()
-
-        }
-      );
-
-
-      await set(
-        ref(
-          rtdb,
-          "transactions/" +
-          firebaseUser.uid +
-          "/" +
-          txRef.id
-        ),
-        {
-
-          id:
-            txRef.id,
-
-          uid:
-            firebaseUser.uid,
-
-          type:
-            "withdrawal",
-
-          withdrawalId:
-            withdrawalId,
-
-          method:
-            method,
-
-          accountNo:
-            accountNo,
-
-          coins:
-            coinAmount,
-
-          bdtAmount:
-            bdtAmount,
-
-          status:
-            "pending",
-
-          createdAt:
-            Date.now()
-
-        }
-      );
-
-    }
-
-
-    /* Balance reduce */
-
-    currentUserProfile.coins =
-      Number(
-        currentUserProfile.coins || 0
-      ) - coinAmount;
-
-
-    saveLocalProfile(
-      currentUserProfile
-    );
-
-
-    await syncUserToFirebase(
-      currentUserProfile
-    );
-
-
-    await loadTransactionHistory();
-
-
-    document
-      .getElementById(
-        "withdraw-form"
-      )
-      .reset();
-
-
-    showToast(
-      "উইথড্র রিকোয়েস্ট সফলভাবে জমা হয়েছে!"
-    );
-
-
-  } catch (error) {
-
-    console.error(
-      "Withdrawal error:",
-      error
-    );
-
-
-    showToast(
-      "Withdrawal save হয়নি। Firebase Rules পরীক্ষা করুন।"
-    );
-
-  }
-
-};
-
-
-/* =========================================================
-   LOAD TRANSACTION HISTORY
-========================================================= */
-
-async function loadTransactionHistory() {
-
-  const container =
-    document.getElementById(
-      "transaction-history-list"
-    );
-
-
-  if (!container) return;
-
-
-  if (!firebaseUser || !db) {
-
-    container.innerHTML =
-      `
-      <div class="text-center py-6 text-slate-500 text-xs">
-        Login করলে transaction history দেখা যাবে
-      </div>
-      `;
-
-    return;
-
-  }
-
-
-  try {
-
-    const q =
-      query(
-        collection(
-          db,
-          "users",
-          firebaseUser.uid,
-          "transactions"
-        ),
-        orderBy(
-          "createdAtClient",
-          "desc"
-        ),
-        limit(50)
-      );
-
-
-    const snapshot =
-      await getDocs(q);
-
-
-    if (snapshot.empty) {
-
-      container.innerHTML =
-        `
-        <div class="text-center py-6 text-slate-500 text-xs">
-          কোনো transaction নেই
-        </div>
-        `;
-
-      return;
-
-    }
-
-
-    const list =
-      snapshot.docs.map(
-        docSnap => ({
-          id:
-            docSnap.id,
-
-          ...docSnap.data()
-        })
-      );
-
-
-    container.innerHTML =
-      list.map(item => `
-
-        <div
-          class="bg-slate-900/80 p-3 rounded-xl border border-slate-800 flex items-center justify-between text-xs"
-        >
-
-          <div>
-
-            <div class="font-bold text-white">
-              ${escapeHTML(item.method || "Transaction")}
+    </section>
+
+    <!-- Hifz & Departments Section -->
+    <section id="hifz" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-primary-700 font-semibold text-sm uppercase tracking-wider bg-primary-50 px-4 py-1 rounded-full">একাডেমিক বিভাগ</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-3">আমাদের হিফজ ও অন্যান্য বিভাগ</h2>
+                <p class="text-slate-600 mt-3">আন্তর্জাতিক মানের তাজবীদ ও মাখরাজ অনুসরণ করে ধাপে ধাপে শিক্ষার্থীদের গড়ে তোলা হয়।</p>
             </div>
 
-            <div class="text-[10px] text-slate-400">
-              ${item.accountNo ? escapeHTML(item.accountNo) : ""}
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:border-primary-200 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-primary-100 text-primary-700 flex items-center justify-center mb-6 group-hover:bg-primary-700 group-hover:text-white transition">
+                        <i class="fa-solid fa-quran text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">হিফজুল কুরআন বিভাগ</h3>
+                    <p class="text-slate-600 mb-5 leading-relaxed">অভিজ্ঞ হুফফাজগণের মাধ্যমে ৩ বছরে সম্পূর্ণ কুরআনুল কারীম সহীহ-শুদ্ধভাবে মুখস্থ করানো ও দাওর সম্পন্ন করা।</p>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-primary-600"></i> প্রতিদিন সবক, সাতসবক ও আমুখতা</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-primary-600"></i> জাতীয় ও আন্তর্জাতিক প্রতিযোগিতার প্রস্তুতি</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-primary-600"></i> সাপ্তাহিক তাজবীদ মাশক ক্লাস</li>
+                    </ul>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:border-primary-200 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-amber-100 text-amber-700 flex items-center justify-center mb-6 group-hover:bg-amber-600 group-hover:text-white transition">
+                        <i class="fa-solid fa-book-open-reader text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">নূরানী ও নাজেরা বিভাগ</h3>
+                    <p class="text-slate-600 mb-5 leading-relaxed">শিশুদের জন্য সহজ পদ্ধতিতে আরবি হরফ চেনা, মাখরাজ ও তাজবীদসহ দেখে দেখে কুরআন পড়া শেখানো।</p>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-amber-600"></i> কুরআন শিক্ষার পাশাপাশি দোয়া ও মাসআলা</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-amber-600"></i> বাংলা, ইংরেজি ও গণিতের প্রাথমিক পাঠ</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-amber-600"></i> হাতের লেখা সুন্দর করার বিশেষ যত্ন</li>
+                    </ul>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-slate-50 rounded-2xl p-8 border border-slate-100 hover:shadow-xl hover:border-primary-200 transition duration-300 group">
+                    <div class="w-14 h-14 rounded-2xl bg-blue-100 text-blue-700 flex items-center justify-center mb-6 group-hover:bg-blue-700 group-hover:text-white transition">
+                        <i class="fa-solid fa-graduation-cap text-2xl"></i>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-900 mb-3">আধুনিক জেনারেল শিক্ষা</h3>
+                    <p class="text-slate-600 mb-5 leading-relaxed">হিফজ সম্পন্ন করে যাতে শিক্ষার্থীরা সাধারণ শিক্ষায় পিছিয়ে না পড়ে, সেজন্য স্কুল সিলেবাসের সমন্বয়।</p>
+                    <ul class="space-y-2.5 text-sm text-slate-700">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-blue-600"></i> বাংলা, ইংরেজি, গণিত ও বিজ্ঞান</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-blue-600"></i> কম্পিউটার ও বেসিক আইটি ধারণা</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-check-circle text-blue-600"></i> ৫ম ও ৮ম শ্রেণির বোর্ড পরীক্ষার প্রস্তুতি</li>
+                    </ul>
+                </div>
             </div>
-
-          </div>
-
-          <div class="text-right">
-
-            <div class="font-bold text-amber-300">
-              ${Number(item.coins || 0).toLocaleString()}
-              কয়েন
-            </div>
-
-            <span
-              class="inline-block text-[10px] px-2 py-0.5 rounded-full border bg-amber-500/20 text-amber-400 border-amber-500/30"
-            >
-              ${escapeHTML(item.status || "pending")}
-            </span>
-
-          </div>
-
         </div>
-
-      `).join("");
-
-
-  } catch (error) {
-
-    console.error(
-      "Transaction load error:",
-      error
-    );
-
-
-    container.innerHTML =
-      `
-      <div class="text-center py-6 text-red-400 text-xs">
-        Transaction load করা যায়নি।
-      </div>
-      `;
-
-  }
-
-}
-
-
-/* =========================================================
-   REFERRAL
-========================================================= */
-
-window.submitReferralCode =
-async function() {
-
-  if (!firebaseUser) {
-
-    showToast(
-      "আগে Login করুন!"
-    );
-
-    openLoginModal();
-
-    return;
-
-  }
-
-
-  const input =
-    document
-      .getElementById(
-        "refer-input-code"
-      )
-      .value
-      .trim()
-      .toUpperCase();
-
-
-  if (!input) {
-
-    showToast(
-      "Referral code লিখুন!"
-    );
-
-    return;
-
-  }
-
-
-  if (
-    currentUserProfile.referredBy
-  ) {
-
-    showToast(
-      "আপনি ইতিমধ্যে referral ব্যবহার করেছেন!"
-    );
-
-    return;
-
-  }
-
-
-  if (
-    input ===
-    currentUserProfile.referralCode
-  ) {
-
-    showToast(
-      "নিজের referral code ব্যবহার করা যাবে না!"
-    );
-
-    return;
-
-  }
-
-
-  try {
-
-    currentUserProfile.referredBy =
-      input;
-
-
-    await window.addCoinsToUser(
-      200,
-      "Referral bonus"
-    );
-
-
-    await syncUserToFirebase(
-      currentUserProfile
-    );
-
-
-    document
-      .getElementById(
-        "refer-input-code"
-      )
-      .value = "";
-
-
-    showToast(
-      "Referral bonus যোগ হয়েছে!"
-    );
-
-  } catch (error) {
-
-    console.error(error);
-
-    showToast(
-      "Referral save হয়নি!"
-    );
-
-  }
-
-};
-
-
-/* =========================================================
-   COPY REFERRAL
-========================================================= */
-
-window.copyReferralLink =
-function() {
-
-  const code =
-    document
-      .getElementById(
-        "user-ref-code-display"
-      )
-      .innerText;
-
-
-  const link =
-    `${window.location.origin}/?ref=${code}`;
-
-
-  navigator.clipboard
-    .writeText(link)
-    .then(() => {
-
-      showToast(
-        "Referral link copy হয়েছে!"
-      );
-
-    })
-    .catch(() => {
-
-      const input =
-        document.createElement(
-          "input"
-        );
-
-
-      input.value =
-        link;
-
-
-      document.body.appendChild(
-        input
-      );
-
-
-      input.select();
-
-
-      document.execCommand(
-        "copy"
-      );
-
-
-      input.remove();
-
-
-      showToast(
-        "Referral link copy হয়েছে!"
-      );
-
-    });
-
-};
-
-
-/* =========================================================
-   SPONSORED TASK
-========================================================= */
-
-window.triggerSmartlinkAd =
-async function(coins) {
-
-  if (!firebaseUser) {
-
-    showToast(
-      "আগে Login করুন!"
-    );
-
-    openLoginModal();
-
-    return;
-
-  }
-
-
-  /*
-    Sponsored URL
-
-    শুধুমাত্র বৈধ/অনুমোদিত sponsor destination
-    ব্যবহার করবে।
-  */
-
-  window.open(
-    "https://asiaso.org/4/bb55e1291be0960bbbcb120dc793c7f3",
-    "_blank",
-    "noopener,noreferrer"
-  );
-
-
-  /*
-    Reward
-  */
-
-  await window.addCoinsToUser(
-    coins,
-    "Sponsored task reward"
-  );
-
-};
-
-
-/* =========================================================
-   SWITCH TAB
-========================================================= */
-
-window.switchTab =
-function(
-  tabId,
-  gameTarget
-) {
-
-  document
-    .querySelectorAll(
-      ".tab-content"
-    )
-    .forEach(
-      el =>
-        el.classList.add(
-          "hidden"
-        )
-    );
-
-
-  const target =
-    document.getElementById(
-      tabId
-    );
-
-
-  if (target) {
-
-    target.classList.remove(
-      "hidden"
-    );
-
-  }
-
-
-  document
-    .querySelectorAll(
-      ".nav-tab-item"
-    )
-    .forEach(el => {
-
-      el.classList.remove(
-        "text-brand-500"
-      );
-
-      el.classList.add(
-        "text-slate-400"
-      );
-
-    });
-
-
-  const nav =
-    document.getElementById(
-      "nav-btn-" +
-      tabId.replace(
-        "tab-",
-        ""
-      )
-    );
-
-
-  if (nav) {
-
-    nav.classList.add(
-      "text-brand-500"
-    );
-
-    nav.classList.remove(
-      "text-slate-400"
-    );
-
-  }
-
-
-  /*
-    আগের gameTarget support রাখা হয়েছে,
-    যাতে পুরোনো onclick ভেঙে না যায়।
-  */
-
-  if (gameTarget) {
-
-    const game =
-      document.getElementById(
-        "task-" +
-        gameTarget +
-        "-card"
-      );
-
-
-    if (game) {
-
-      setTimeout(() => {
-
-        game.scrollIntoView({
-          behavior:
-            "smooth"
-        });
-
-      }, 100);
-
-    }
-
-  }
-
-
-  window.scrollTo({
-    top: 0,
-    behavior: "smooth"
-  });
-
-};
-
-
-/* =========================================================
-   CONVERTER
-========================================================= */
-
-window.convertCoinsToBDT =
-function() {
-
-  const input =
-    Number(
-      document.getElementById(
-        "calc-coins-input"
-      ).value
-    ) || 0;
-
-
-  const bdt =
-    (input / 100)
-      .toFixed(2);
-
-
-  document.getElementById(
-    "calc-bdt-output"
-  ).innerText =
-    `৳ ${bdt}`;
-
-};
-
-
-/* =========================================================
-   WITHDRAWAL THRESHOLD
-========================================================= */
-
-window.updateWithdrawalThreshold =
-function(method) {
-
-  const map = {
-
-    bKash:
-      "বিকাশ: ৫,০০০ কয়েন = ৳৫০",
-
-    Nagad:
-      "নগদ: ৫,০০০ কয়েন = ৳৫০",
-
-    Rocket:
-      "রকেট: ৫,০০০ কয়েন = ৳৫০",
-
-    Recharge:
-      "রিচার্জ: ২,০০০ কয়েন = ৳২০",
-
-    Crypto:
-      "ক্রিপ্টো: ৫০,০০০ কয়েন = ৳৫০০",
-
-    Payoneer:
-      "Payoneer: ৫০,০০০ কয়েন = ৳৫০০"
-
-  };
-
-
-  document.getElementById(
-    "withdraw-threshold-hint"
-  ).innerText =
-    "💡 সর্বনিম্ন উইথড্র লিমিট: " +
-    (map[method] || "");
-
-};
-
-
-/* =========================================================
-   LOGOUT
-========================================================= */
-
-window.handleLogout =
-async function() {
-
-  try {
-
-    /*
-      IMPORTANT:
-      Device lock ইচ্ছাকৃতভাবে remove করা হচ্ছে না।
-
-      তাই logout করার পরেও এই device-এ
-      অন্য account login করা যাবে না।
-    */
-
-    if (auth) {
-
-      await signOut(
-        auth
-      );
-
-    }
-
-
-    currentUserProfile.isLoggedIn =
-      false;
-
-
-    saveLocalProfile(
-      currentUserProfile
-    );
-
-
-    updateDashboardUI(
-      currentUserProfile
-    );
-
-
-    showToast(
-      "সফলভাবে লগআউট হয়েছে। এই ডিভাইসে একই account-ই পুনরায় ব্যবহার করা যাবে।"
-    );
-
-
-  } catch (error) {
-
-    console.error(
-      "Logout error:",
-      error
-    );
-
-
-    showToast(
-      "Logout error!"
-    );
-
-  }
-
-};
-
-
-/* =========================================================
-   TOAST
-========================================================= */
-
-window.showToast =
-function(message) {
-
-  const toast =
-    document.getElementById(
-      "toast-msg"
-    );
-
-
-  const text =
-    document.getElementById(
-      "toast-text"
-    );
-
-
-  text.innerText =
-    message;
-
-
-  toast.classList.remove(
-    "hidden"
-  );
-
-
-  setTimeout(() => {
-
-    toast.classList.add(
-      "hidden"
-    );
-
-  }, 3000);
-
-};
-
-
-/* =========================================================
-   SOUND
-========================================================= */
-
-function playWinSound() {
-
-  try {
-
-    const AudioContext =
-      window.AudioContext ||
-      window.webkitAudioContext;
-
-
-    const ctx =
-      new AudioContext();
-
-
-    const osc =
-      ctx.createOscillator();
-
-
-    const gain =
-      ctx.createGain();
-
-
-    osc.connect(gain);
-
-    gain.connect(
-      ctx.destination
-    );
-
-
-    osc.type =
-      "triangle";
-
-
-    osc.frequency.setValueAtTime(
-      440,
-      ctx.currentTime
-    );
-
-
-    osc.frequency.exponentialRampToValueAtTime(
-      880,
-      ctx.currentTime + 0.3
-    );
-
-
-    gain.gain.setValueAtTime(
-      0.15,
-      ctx.currentTime
-    );
-
-
-    gain.gain.exponentialRampToValueAtTime(
-      0.01,
-      ctx.currentTime + 0.3
-    );
-
-
-    osc.start();
-
-    osc.stop(
-      ctx.currentTime + 0.3
-    );
-
-  } catch (e) {}
-
-}
-
-
-/* =========================================================
-   ESCAPE HTML
-========================================================= */
-
-function escapeHTML(value) {
-
-  return String(value ?? "")
-    .replace(
-      /&/g,
-      "&amp;"
-    )
-    .replace(
-      /</g,
-      "&lt;"
-    )
-    .replace(
-      />/g,
-      "&gt;"
-    )
-    .replace(
-      /"/g,
-      "&quot;"
-    )
-    .replace(
-      /'/g,
-      "&#039;"
-    );
-
-}
-
-
-/* =========================================================
-   INITIAL UI
-========================================================= */
-
-updateDashboardUI(
-  currentUserProfile
-);
-
-
-/* =========================================================
-   URL REFERRAL DETECTION
-========================================================= */
-
-const urlParams =
-  new URLSearchParams(
-    window.location.search
-  );
-
-
-const refCode =
-  urlParams.get(
-    "ref"
-  );
-
-
-if (refCode) {
-
-  setTimeout(() => {
-
-    const input =
-      document.getElementById(
-        "refer-input-code"
-      );
-
-
-    if (input) {
-
-      input.value =
-        refCode
-          .toUpperCase();
-
-    }
-
-  }, 1000);
-
-}
-
-
-/* =========================================================
-   PAGE READY
-========================================================= */
-
-console.log(
-  "TakaEarn Firebase version loaded."
-);
-
-
-console.log(
-  "Math Quiz removed."
-);
-
-
-console.log(
-  "Firestore collections:"
-);
-
-
-console.log(
-  "users/{uid}"
-);
-
-
-console.log(
-  "users/{uid}/earnings/{earningId}"
-);
-
-
-console.log(
-  "users/{uid}/transactions/{transactionId}"
-);
-
-
-console.log(
-  "withdrawals/{withdrawalId}"
-);
-
-
-console.log(
-  "deviceBindings/{deviceInstallationId}"
-);
-
-
-console.log(
-  "Realtime Database paths:"
-);
-
-
-console.log(
-  "users/{uid}"
-);
-
-
-console.log(
-  "earnings/{uid}/{earningId}"
-);
-
-
-console.log(
-  "transactions/{uid}/{transactionId}"
-);
-
-
-console.log(
-  "withdrawals/{uid}/{withdrawalId}"
-);
-
-
-console.log(
-  "deviceBindings/{deviceInstallationId}"
-);
-
-</script>
-
+    </section>
+
+    <!-- Daily Routine Section -->
+    <section id="routine" class="py-20 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-primary-700 font-semibold text-sm uppercase tracking-wider bg-white px-4 py-1 rounded-full shadow-sm">সময়সূচি</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-3">দৈনিক মাদরাসা রুটিন (হিফজ বিভাগ)</h2>
+                <p class="text-slate-600 mt-2">শৃঙ্খলাবদ্ধ জীবনযাপনের জন্য আমাদের প্রতিদিনের কার্যক্রম।</p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-lg border border-slate-100 overflow-hidden">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead>
+                            <tr class="bg-primary-800 text-white">
+                                <th class="py-4 px-6 font-semibold">সময়</th>
+                                <th class="py-4 px-6 font-semibold">কার্যক্রম</th>
+                                <th class="py-4 px-6 font-semibold">তত্ত্বাবধায়ক</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-100 text-slate-700">
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">ভোর ৪:৩০ - ৫:৩০</td>
+                                <td class="py-4 px-6">ঘুম থেকে ওঠা, তাহাজ্জুদ, ফজর নামাজ ও সকালের জিকির</td>
+                                <td class="py-4 px-6"><span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">হোস্টেল সুপার</span></td>
+                            </tr>
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">সকাল ৫:৩০ - ৮:০০</td>
+                                <td class="py-4 px-6">সবক শোনানো ও নতুন সবক মুখস্থকরণ</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full text-xs font-medium">হিফজ উস্তাদ</span></td>
+                            </tr>
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">সকাল ৮:০০ - ৮:৪৫</td>
+                                <td class="py-4 px-6">সকালের নাস্তা ও বিশ্রাম</td>
+                                <td class="py-4 px-6"><span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">খাদিম</span></td>
+                            </tr>
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">সকাল ৯:০০ - ১২:০০</td>
+                                <td class="py-4 px-6">সাতসবক ও আমুখতা আদায় (১ ঘন্টা জেনারেল ক্লাসসহ)</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full text-xs font-medium">বিষয়ভিত্তিক শিক্ষক</span></td>
+                            </tr>
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">দুপুর ১২:০০ - ২:৩০</td>
+                                <td class="py-4 px-6">গোসল, যোহর নামাজ, দুপুরের খাবার ও কাইলুলা (বিশ্রাম)</td>
+                                <td class="py-4 px-6"><span class="bg-slate-100 px-3 py-1 rounded-full text-xs font-medium">হোস্টেল সুপার</span></td>
+                            </tr>
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">বিকাল ৩:৩০ - ৫:৩০</td>
+                                <td class="py-4 px-6">সবক পড়া ও আছরের পর শরীরচর্চা/খেলাধুলা</td>
+                                <td class="py-4 px-6"><span class="bg-amber-100 text-amber-800 px-3 py-1 rounded-full text-xs font-medium">ক্রীড়া শিক্ষক</span></td>
+                            </tr>
+                            <tr class="hover:bg-primary-50/50 transition">
+                                <td class="py-4 px-6 font-medium text-primary-800 whitespace-nowrap">রাত ৬:৩০ - ৯:৩০</td>
+                                <td class="py-4 px-6">মাগরিব ও এশার নামাজ, সবক মুখস্থ, রাতের খাবার ও ঘুম</td>
+                                <td class="py-4 px-6"><span class="bg-emerald-100 text-emerald-800 px-3 py-1 rounded-full text-xs font-medium">হিফজ উস্তাদ</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Residential Info Section -->
+    <section id="residential" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-primary-700 font-semibold text-sm uppercase tracking-wider bg-primary-50 px-4 py-1 rounded-full">আবাসিক সুবিধা</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-3 mb-5">নিরাপদ, পরিচ্ছন্ন ও ঘরোয়া পরিবেশে আবাসন</h2>
+                    <p class="text-slate-600 mb-8 leading-relaxed">
+                        অভিভাবকবৃন্দ নিশ্চিন্তে আপনার সন্তানকে আমাদের আবাসিক শাখায় দিতে পারেন। ২৪ ঘন্টা সিসিটিভি ক্যামেরা ও অভিজ্ঞ শিক্ষকদের সার্বক্ষণিক তত্ত্বাবধান।
+                    </p>
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-primary-100 text-primary-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-utensils"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">পুষ্টিকর খাবার</h4>
+                                <p class="text-sm text-slate-600">দৈনিক ৩ বেলা মানসম্মত ও স্বাস্থ্যকর খাবার।</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-primary-100 text-primary-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-shield-halved"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">২৪/৭ নিরাপত্তা</h4>
+                                <p class="text-sm text-slate-600">সম্পূর্ণ ক্যাম্পাস সিসিটিভি দ্বারা নিয়ন্ত্রিত।</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-primary-100 text-primary-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-kit-medical"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">প্রাথমিক চিকিৎসা</h4>
+                                <p class="text-sm text-slate-600">তাৎক্ষণিক চিকিৎসার জন্য সার্বক্ষণিক ফার্স্ট এইড।</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-primary-100 text-primary-700 flex items-center justify-center shrink-0">
+                                <i class="fa-solid fa-fan"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-slate-900">আলো-বাতাসযুক্ত কক্ষ</h4>
+                                <p class="text-sm text-slate-600">প্রতিটি শিক্ষার্থীর জন্য আলাদা বেড ও লকার।</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fee Structure Card -->
+                <div class="bg-gradient-to-br from-primary-900 to-emerald-900 text-white rounded-3xl p-8 shadow-2xl">
+                    <h3 class="text-2xl font-bold text-gold-400 mb-6">মাসিক ফি ও খরচের বিবরণ</h3>
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center border-b border-white/15 pb-3">
+                            <span>ভর্তি ফি (এককালীন)</span>
+                            <span class="font-bold text-lg">৩,০০০ টাকা</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/15 pb-3">
+                            <span>আবাসিক থাকা ও খাওয়া (মাসিক)</span>
+                            <span class="font-bold text-lg">৪,৫০০ টাকা</span>
+                        </div>
+                        <div class="flex justify-between items-center border-b border-white/15 pb-3">
+                            <span>অনাবাসিক বেতন (মাসিক)</span>
+                            <span class="font-bold text-lg">১,২০০ টাকা</span>
+                        </div>
+                        <div class="flex justify-between items-center pb-2">
+                            <span>ডে-কেয়ার (সকাল-বিকাল খাবারসহ)</span>
+                            <span class="font-bold text-lg">২,৮০০ টাকা</span>
+                        </div>
+                    </div>
+                    <p class="text-xs text-primary-200 mt-6 bg-white/10 p-3 rounded-xl">
+                        <i class="fa-solid fa-circle-info text-gold-400 mr-1"></i> এতিম ও অসচ্ছল মেধাবী শিক্ষার্থীদের জন্য বিশেষ ছাড়ের ব্যবস্থা রয়েছে।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notice Board Section (Dynamic from Admin Panel) -->
+    <section id="notices" class="py-20 bg-slate-50">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-end mb-10 gap-4">
+                <div>
+                    <span class="text-primary-700 font-semibold text-sm uppercase tracking-wider bg-white px-4 py-1 rounded-full shadow-sm">আপডেট</span>
+                    <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mt-3">নোটিশ বোর্ড</h2>
+                </div>
+                <button onclick="openAdminModal()" class="text-sm font-semibold text-primary-700 hover:text-primary-900 flex items-center gap-1.5 bg-primary-50 px-4 py-2 rounded-xl border border-primary-200 cursor-pointer">
+                    <i class="fa-solid fa-plus-circle"></i> নতুন নোটিশ যোগ করুন (অ্যাডমিন)
+                </button>
+            </div>
+
+            <div id="noticeList" class="space-y-4">
+                <!-- Notices will be dynamically rendered here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Online Admission Form Section -->
+    <section id="admission" class="py-20 bg-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-slate-50 rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-xl">
+                <div class="text-center mb-10">
+                    <span class="text-gold-600 font-semibold text-sm uppercase tracking-wider bg-amber-100 px-4 py-1 rounded-full">ভর্তি ২০২৬-২৭</span>
+                    <h2 class="text-3xl font-bold text-slate-900 mt-3">অনলাইন প্রাথমিক ভর্তি ফরম</h2>
+                    <p class="text-slate-600 mt-2">নিচের ফরমটি পূরণ করে জমা দিন, আমাদের অফিস থেকে শীঘ্রই যোগাযোগ করা হবে।</p>
+                </div>
+
+                <form id="admissionForm" onsubmit="handleAdmissionSubmit(event)" class="space-y-6">
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">শিক্ষার্থীর নাম *</label>
+                            <input type="text" required placeholder="যেমন: আব্দুল্লাহ আল মামুন" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">বয়স *</label>
+                            <input type="number" required placeholder="যেমন: ৮" min="4" max="20" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">পিতা/অভিভাবকের নাম *</label>
+                            <input type="text" required placeholder="অভিভাবকের পূর্ণ নাম" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">মোবাইল নম্বর *</label>
+                            <input type="tel" required placeholder="০১৭XXXXXXXX" class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white">
+                        </div>
+                    </div>
+
+                    <div class="grid sm:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">বিভাগ নির্বাচন করুন *</label>
+                            <select required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white">
+                                <option value="">নির্বাচন করুন</option>
+                                <option value="hifz">হিফজুল কুরআন বিভাগ</option>
+                                <option value="nurani">নূরানী ও নাজেরা বিভাগ</option>
+                                <option value="general">আধুনিক জেনারেল শাখা</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-slate-700 mb-2">ধরন *</label>
+                            <select required class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white">
+                                <option value="residential">আবাসিক</option>
+                                <option value="non-residential">অনাবাসিক</option>
+                                <option value="daycare">ডে-কেয়ার</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-700 mb-2">ঠিকানা / মন্তব্য</label>
+                        <textarea rows="3" placeholder="বর্তমান ঠিকানা লিখুন..." class="w-full px-4 py-3 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 focus:border-primary-600 outline-none bg-white"></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full bg-primary-700 hover:bg-primary-800 text-white font-bold py-4 rounded-xl shadow-lg transition transform hover:-translate-y-0.5 text-lg">
+                        আবেদন জমা দিন <i class="fa-solid fa-paper-plane ml-2"></i>
+                    </button>
+                </form>
+
+                <!-- Success Message Box (hidden by default) -->
+                <div id="admissionSuccess" class="hidden mt-6 bg-emerald-100 border border-emerald-300 text-emerald-900 p-4 rounded-xl text-center font-medium">
+                    <i class="fa-solid fa-circle-check text-emerald-600 text-xl mr-2"></i>
+                    আপনার প্রাথমিক ভর্তি আবেদনটি সফলভাবে জমা হয়েছে! আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব।
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary-950 text-primary-100 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-10 pb-12 border-b border-primary-800">
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-10 h-10 rounded-xl bg-primary-800 text-gold-400 flex items-center justify-center">
+                            <i class="fa-solid fa-book-quran text-xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white">Tahfizul Quran Ideal Madrasa</h3>
+                    </div>
+                    <p class="text-sm text-primary-200 leading-relaxed">
+                        আগামী প্রজন্মকে কুরআনের আলোয় আলোকিত এবং আদর্শ নাগরিক হিসেবে গড়ে তোলাই আমাদের মূল লক্ষ্য।
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">দ্রুত লিংক</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#hifz" class="hover:text-gold-400 transition">হিফজ বিভাগ</a></li>
+                        <li><a href="#routine" class="hover:text-gold-400 transition">দৈনিক রুটিন</a></li>
+                        <li><a href="#residential" class="hover:text-gold-400 transition">আবাসিক তথ্য ও ফি</a></li>
+                        <li><a href="#notices" class="hover:text-gold-400 transition">নোটিশ বোর্ড</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">যোগাযোগ</h4>
+                    <ul class="space-y-2.5 text-sm">
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-gold-400"></i> প্রধান সড়ক, ঢাকা, বাংলাদেশ</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-phone text-gold-400"></i> ০১৭১২-৩৪৫৬৭৮, ০১৮১২-৩৪৫৬৭৮</li>
+                        <li class="flex items-center gap-2"><i class="fa-solid fa-envelope text-gold-400"></i> info@tahfizulquran.edu.bd</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="text-center text-xs text-primary-300 pt-8">
+                © ২০২৬ Tahfizul Quran Ideal Madrasa. সর্বস্বত্ব সংরক্ষিত। (ডেমো ওয়েবসাইট)
+            </div>
+        </div>
+    </footer>
+
+    <!-- Admin Panel Modal -->
+    <div id="adminModal" class="fixed inset-0 z-50 hidden bg-slate-900/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white rounded-3xl shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-y-auto">
+            <!-- Modal Header -->
+            <div class="flex justify-between items-center p-6 border-b border-slate-100 sticky top-0 bg-white z-10">
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 rounded-xl bg-slate-800 text-gold-400 flex items-center justify-center">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-slate-900">সহজ অ্যাডমিন প্যানেল (ডেমো)</h3>
+                        <p class="text-xs text-slate-500">এখান থেকে নতুন নোটিশ যোগ বা ডিলিট করুন</p>
+                    </div>
+                </div>
+                <button onclick="closeAdminModal()" class="w-9 h-9 rounded-full hover:bg-slate-100 flex items-center justify-center text-slate-500 cursor-pointer">
+                    <i class="fa-solid fa-xmark text-xl"></i>
+                </button>
+            </div>
+
+            <!-- Modal Body -->
+            <div class="p-6 space-y-6">
+                <!-- Add New Notice Form -->
+                <form onsubmit="addNotice(event)" class="bg-slate-50 p-5 rounded-2xl border border-slate-200 space-y-4">
+                    <h4 class="font-bold text-slate-800">নতুন নোটিশ প্রকাশ করুন</h4>
+                    <div>
+                        <input id="noticeTitleInput" type="text" required placeholder="নোটিশের শিরোনাম লিখুন..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 outline-none bg-white text-sm">
+                    </div>
+                    <div>
+                        <textarea id="noticeBodyInput" rows="2" required placeholder="বিস্তারিত তথ্য লিখুন..." class="w-full px-4 py-2.5 rounded-xl border border-slate-300 focus:ring-2 focus:ring-primary-600 outline-none bg-white text-sm"></textarea>
+                    </div>
+                    <button type="submit" class="bg-primary-700 hover:bg-primary-800 text-white text-sm font-semibold px-5 py-2.5 rounded-xl shadow transition">
+                        <i class="fa-solid fa-plus mr-1"></i> ওয়েবসাইটে প্রকাশ করুন
+                    </button>
+                </form>
+
+                <!-- Manage Existing Notices -->
+                <div>
+                    <h4 class="font-bold text-slate-800 mb-3">বর্তমান নোটিশসমূহ</h4>
+                    <div id="adminNoticeList" class="space-y-3">
+                        <!-- Managed notices appear here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Initial Mock Notices
+        let notices = [
+            {
+                id: 1,
+                date: "২৮ ডিসেম্বর ২০২৬",
+                title: "২০২৬-২৭ শিক্ষাবর্ষে নতুন ভর্তি কার্যক্রম শুরু",
+                body: "আগামী ১লা জানুয়ারি থেকে হিফজ, নূরানী ও নাজেরা বিভাগে আবাসিক ও অনাবাসিক ভর্তি ফরম বিতরণ শুরু হবে।"
+            },
+            {
+                id: 2,
+                date: "২০ ডিসেম্বর ২০২৬",
+                title: "মাসিক অভিভাবক সমাবেশের বিজ্ঞপ্তি",
+                body: "আগামী শুক্রবার সকাল ৯:০০ ঘটিকায় মাদরাসা মিলনায়তনে শিক্ষার্থীদের অগ্রগতি বিষয়ে অভিভাবক সমাবেশ অনুষ্ঠিত হবে।"
+            },
+            {
+                id: 3,
+                date: "১০ ডিসেম্বর ২০২৬",
+                title: "বার্ষিক ক্বেরাত ও হিফজ প্রতিযোগিতা",
+                body: "মাদরাসার বার্ষিক ক্বেরাত ও হিফজ প্রতিযোগিতার নিবন্ধন চলছে। আগ্রহী শিক্ষার্থীদের নিজ নিজ উস্তাদের কাছে নাম জমা দেওয়ার অনুরোধ করা হলো।"
+            }
+        ];
+
+        // Render Notices to both Public Board and Admin Panel
+        function renderNotices() {
+            const noticeList = document.getElementById('noticeList');
+            const adminNoticeList = document.getElementById('adminNoticeList');
+            const tickerText = document.getElementById('tickerText');
+
+            // Update ticker with latest notice
+            if (notices.length > 0) {
+                tickerText.innerText = notices[0].title + " — " + notices[0].body;
+            } else {
+                tickerText.innerText = "তাহফিজুল কুরআন আইডিয়াল মাদরাসায় আপনাকে স্বাগতম!";
+            }
+
+            // Public Notice Board
+            if (notices.length === 0) {
+                noticeList.innerHTML = `<div class="bg-white p-8 rounded-2xl text-center text-slate-500 border border-slate-100">বর্তমানে কোনো নোটিশ নেই।</div>`;
+            } else {
+                noticeList.innerHTML = notices.map(n => `
+                    <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-100 hover:shadow-md transition flex flex-col sm:flex-row gap-4 sm:items-center justify-between">
+                        <div class="space-y-1.5">
+                            <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-primary-700 bg-primary-50 px-3 py-1 rounded-full">
+                                <i class="fa-regular fa-calendar"></i> ${n.date}
+                            </span>
+                            <h3 class="text-lg font-bold text-slate-900">${n.title}</h3>
+                            <p class="text-sm text-slate-600">${n.body}</p>
+                        </div>
+                    </div>
+                `).join('');
+            }
+
+            // Admin Panel Notice List
+            adminNoticeList.innerHTML = notices.map(n => `
+                <div class="flex items-start justify-between gap-4 bg-white p-4 rounded-xl border border-slate-200">
+                    <div>
+                        <p class="text-xs text-slate-400 mb-0.5">${n.date}</p>
+                        <h5 class="font-semibold text-slate-800 text-sm">${n.title}</h5>
+                    </div>
+                    <button onclick="deleteNotice(${n.id})" class="text-red-500 hover:text-red-700 hover:bg-red-50 p-2 rounded-lg transition cursor-pointer shrink-0" title="ডিলিট করুন">
+                        <i class="fa-solid fa-trash-can"></i>
+                    </button>
+                </div>
+            `).join('');
+        }
+
+        // Add Notice from Admin Panel
+        function addNotice(e) {
+            e.preventDefault();
+            const titleInput = document.getElementById('noticeTitleInput');
+            const bodyInput = document.getElementById('noticeBodyInput');
+
+            const newNotice = {
+                id: Date.now(),
+                date: "আজকের নোটিশ",
+                title: titleInput.value.trim(),
+                body: bodyInput.value.trim()
+            };
+
+            notices.unshift(newNotice);
+            renderNotices();
+
+            titleInput.value = '';
+            bodyInput.value = '';
+        }
+
+        // Delete Notice
+        function deleteNotice(id) {
+            notices = notices.filter(n => n.id !== id);
+            renderNotices();
+        }
+
+        // Admin Modal Controls
+        function openAdminModal() {
+            document.getElementById('adminModal').classList.remove('hidden');
+        }
+        function closeAdminModal() {
+            document.getElementById('adminModal').classList.add('hidden');
+        }
+
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            document.getElementById('mobileMenu').classList.toggle('hidden');
+        }
+
+        // Admission Form Submission
+        function handleAdmissionSubmit(e) {
+            e.preventDefault();
+            document.getElementById('admissionSuccess').classList.remove('hidden');
+            e.target.reset();
+            setTimeout(() => {
+                document.getElementById('admissionSuccess').classList.add('hidden');
+            }, 6000);
+        }
+
+        // Initialize on load
+        window.onload = function() {
+            renderNotices();
+        };
+    </script>
 </body>
 </html>
